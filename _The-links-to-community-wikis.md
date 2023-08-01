@@ -1,0 +1,1 @@
+java.lang.IllegalArgumentException: a community wiki for Project CBT has not been created.
