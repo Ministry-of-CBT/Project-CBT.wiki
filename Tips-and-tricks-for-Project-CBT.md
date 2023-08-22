@@ -1,3 +1,4 @@
+```
 > Scarlet 
 > Tip 0: Recreating worlds if you die early 😭
 > PlaY BeaR 
@@ -40,3 +41,4 @@
 > Tip 19: marisex is here to save us all, oh ohhh fuck im gonna greg inside marisa 
 > Judith the Steampunker 
 > Tip 20: :LeSanae:
+```
