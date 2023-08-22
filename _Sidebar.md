@@ -1,1 +1,1 @@
-egg
+Tips and Tricks sponsored by our dear discord members
