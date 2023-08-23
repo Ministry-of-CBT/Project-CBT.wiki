@@ -41,4 +41,16 @@
 > Tip 19: marisex is here to save us all, oh ohhh fuck im gonna greg inside marisa 
 > Judith the Steampunker 
 > Tip 20: :LeSanae:
+> Crossheir
+> Tip 21: no, Maria is gonna greg inside you. 
+> toelover778
+> Tip 22: eat horse armor
+> Cane1712
+> Tip #23 Crafting table is ZPM tier
+> Cerbs 
+> Tip 24: Get a degree in comp sci, it'll be faster than learning how CBT circuitry works.
+> :Marisad:
+> Tip 25: Make zombie brains and liquid concrete your main source of food
+> Judith the Steampunker 
+> Tip 26: Your liquid concrete rations will be decreased if gregging is found to be insufficient.
 ```
