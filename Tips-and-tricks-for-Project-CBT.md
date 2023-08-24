@@ -53,4 +53,8 @@
 > Tip 25: Make zombie brains and liquid concrete your main source of food
 > Judith the Steampunker 
 > Tip 26: Your liquid concrete rations will be decreased if gregging is found to be insufficient.
+> RedDragon842
+> Tip 27: To increase gregging, it is advised you
+> rainbuu the idiot 
+> Tip 28: Consume soap bars dipped in concrete. This is automated in UHV.
 ```
