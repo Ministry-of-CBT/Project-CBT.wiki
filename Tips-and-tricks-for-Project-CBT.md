@@ -57,4 +57,36 @@
 > Tip 27: To increase gregging, it is advised you
 > rainbuu the idiot 
 > Tip 28: Consume soap bars dipped in concrete. This is automated in UHV.
+> oliwier509
+> Tip 29: Your Italian citizenship will be revoked if your base does not resemble spaghetti by ULV
+> :Marisad:
+> Tip 30: I use arch btw
+> Judith the Steampunker
+> Tip 31: FTB Quests is shit, always use BetterQuesting
+> Bread
+> Tip 32: Quests are for losers
+> Judith the Steampunker
+> Tip 33: What the fuck is arch and how do i get rid of it :trollface: 
+> rainbuu the idiot
+> Tip 34: FTB Quests is not that shit so you should use it instead of BQ :trolling:
+> Judith the Steampunker
+> Tip 35: Completely disregard what tip 34 is saying :TROLLEDCRAZY: 
+> oliwier509
+> Tip 36: This modpack has installed Rensenware onto your PCs root directory and has been set to fuck it raw in a random amount of time from installation, the timer goes down every second you spend away from playing the pack.
+> RedDragon842
+> Tip 37: ¥̷̏͘ð̸̐͠µ̸̍͝ ̸̈́͝w̸͂̉ï̸̏͌l̴͒l ßê g̊̕r̶̊͠ề̷̈́g̴͂̏ï̸͛£ïêÐ. ̈́́Ð̶͒͛ð̴̋ ñð† rê§ï§†̶̌͂.̶̋̈́
+> KePiadina
+> Tip 38: This modpack is meant to be played while consulting a wiki. Unfortunately, there are no wikis available. 
+> Bread 
+> Tip 39: I like kissing while being railed, make sure to keep me happy
+> User does not exist
+> Tip 40: Tip does not exist, sorry.
+> Cerbs
+> Tip 41: Never trust what bread says, my therapist told me that my bread can't be alive, it's not toasting itself, and  no matter how catchy sentient bread songs might be, bread is just the cool friend who lies to you about how unhealthy they are. Also there is no rule 40.
+> Judith the Steampunker
+> Tip 42: I forgot what i was supposed to put here :putin:
+> PeterKrut 
+> Tip 43: This modpack will drain your sanity, but there is a trick: you're immune to it if you already insane.
+> :Marisad:
+> Tip 44: This modpack may drain your sanity, but Marisa will also drain your balls.
 ```
