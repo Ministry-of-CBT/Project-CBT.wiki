@@ -131,4 +131,62 @@
 > Tip 52: CBT helps bone growth.
 > Judith the Steampunker 
 > Tip 53: Stronger bones means more gregging!
+> kravisni 
+> Tip 54: And more gregging means stronger bones!
+> :Marisad: 
+> Tip 55: Drink Twin Island's Milk for stronger bones. Painful death to the lactose intolerant, for you there is no lament! 
+> GuyApooye 
+> Tip 56: Tip number 40 is stupid, please do not listen to it.
+> EnderReaper64 
+> Tip 40.5: Tip 40 never existed, and never has
+> :Marisad: 
+> Tip 57: This statement is false
+> oliwier509 
+> Tip 58: STOP POSTING ABOUT HEY MISTER! I'M TIRED OF SEEING IT! my friends on Reddit send me memes, on discord its FUCKING memes, I was in a server right? and ALL OF THE CHANNELS were just hey mister stuff. I-I showed my pet bat to my touhou friend and I looked at the bat and I said "Hey dude, when the bat pulled your yukata and said 'HEY MISTER' HAHA *imitates septette for the dead princess "I fucking looked at a person with a yukata and said "HEY MISTER DO YOU WANNA HAVE SEX?" I LOOKED AT MY PENIS AND SAID "PENIS? MORE LIKE 200834" AAAAAAAAAAAAAAAAAAAAAHH
+Famelovey 
+> Tip 59: always pick tails.png
+> diego26007 
+> Tip 60: Touhou is a collection of Waifus, not a game
+> oliwier509
+> Tip 61: "Viva la France and prepare to Shit your Pants" -Napoleon Bonaparte
+> diego26007 
+> Tip 62: Disregard tip 61, France doesn't exist and Napoleon Bonaparte was against Marisex
+> Judith the Steampunker
+> Tip 63: I hate the fr*nch
+> Famelovey
+> Tip 64: fuck_yo_man.png
+> Judith the Steampunker 
+> Tip 65: What is tip 64 and how do i get rid of it :TROLLEDCRAZY:
+> diego26007 
+> Tip 66: Tip 65, tip 64 is 200834 and you can't get rid of it, hope that helps 
+> diego26007 
+> Tip 67: Tip 63 is based
+> Judith the Steampunker 
+> Tip 68: Tip 66, i want to die
+> Judith the Steampunker
+> Tip 69: Does not exist
+> Famelovey 
+> Tip 70: dear tip 66, delete_this_now_hey_mister.png
+> diego26007 
+> Tip 71: Why tip 70
+> diego26007 
+> Tip 72: Sources say that you can sleep with Okuu if you sleep in the Nether 
+> oliwier509
+> Tip 73: This pack is like George Orwell’s uhh book, 1984 
+> :Marisad: 
+> Tip 74: these tips are getting low quality now
+> Famelovey 
+> Tip 75: A dude has 4 different types of girls.. 1. Wifey 2. Boo 3. Bitches 4. Ho's
+> 1) Wifey is the only one that is irreplaceable.. She is the girl that the guy loves and will always love, and he never wants to see her with another man.. But.. He will cheat on her with Boo, Bitches, and Ho's until he is mature enough to realize that if he loses Wifey he would be screwed, and NEVER be happy again..
+> 2) Boo is replaceable, she thinks she's Wifey, but will NEVER be Wifey because Wifey is irreplaceable.. she can NEVER replace her.. Boo tries to take Wifeys spot, but once she attempts, the guy allows her to get a TASTE of Wifey's spot... but will NEVER achieve her spot for any longer than a few months, then the man goes back to Wifey.. And Boo either gets replaced with another Boo, or, the man matures and decides that Wifey is the one for him.. (Ladies.. you don't want to be BOO) .
+> 3) Bitches.. A female that a male uses only for sex or other sexually related events..Dat call when Wifey acting up and you need a quick nut. The bitch is the first one running there.
+> 4) Ho's.. enough said! Trying to move up in life, Wants to be a Bitch or a Boo. Hoes are just the girls you bag for no reason and have them in your phone. Backups incase a bitch or a boo slips up. Then you replace with a hoe
+> oliwier509 
+> Tip 76: Reacting to: "Tip 74: these tips are getting low quality now" part 1 ep 1 
+> diego26007 
+> Tip 77: That Reimu is a Spy!
+> Bread 
+> Tip 78: I hate anime and girls
+> Cerbs
+> Tip 79: In Soviet Russia, slime eats you.
 ```
