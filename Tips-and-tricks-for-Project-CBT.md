@@ -189,116 +189,111 @@ Famelovey
 > Tip 78: I hate anime and girls
 > Cerbs
 > Tip 79: In Soviet Russia, slime eats you.
-Judith the Steampunker — 08/27/2023 8:48 PM
-Tip 80: Tip 74 is false
-diego26007 — 08/27/2023 10:20 PM
-Tip 81: Tip 78 clearly hasn't heard about Marisex
-Judith the Steampunker — 08/27/2023 10:22 PM
-Tip 82: :FeedTheMemes:
-diego26007 — 08/27/2023 10:23 PM
-Tip 83: What is a Norxondor Gorgonax Gate and how do I get rid of it
-oliwier509 — 08/27/2023 10:25 PM
-Tip 84: 19
-Judith the Steampunker — 08/27/2023 11:10 PM
-Tip 85: :marisa:
-Bread — 08/28/2023 12:42 AM
-Tip 86: The SEX! multiblock is the first machine you will craft, use it for evil
-Five nights at Floppa 1 god — 08/28/2023 2:45 AM
-Tip 87: you should play Five Nights at Floppa 0
-Judith the Steampunker — 08/28/2023 2:52 AM
-Tip 88: Infinite mokou reaction memes
-oliwier509 — 08/28/2023 3:35 AM
-Tip 89: By playing this pack you consent to your Marisex being recorded and used as training material for the Marisex AI
-diego26007 — 08/28/2023 3:52 AM
-Tip 90: By not playing this pack you consent to your IP address being grabbed to be used as a Marisex Training Playground
-Wasd YT — 08/28/2023 4:01 PM
-Tip 91: Dont forget to download the Earrape resource pack that makes everything louder for a true gaming experience
-peachey!! — 08/28/2023 7:34 PM
-Tip 92: Marisa
-Cane1712 — 08/28/2023 9:36 PM
-Tip 93: why the fuck do you find Marisa hot? Bro she's just a normal fucking white woman
-Judith the Steampunker — 08/28/2023 10:33 PM
-Tip 94: Kill lunarians. Behead lunarians.
-diego26007 — 08/28/2023 10:42 PM
-Tip 95: Kill Canadians (in r/place). Behead Canadians (in r/place) 
-Bread — Yesterday at 12:47 AM
-Tip 96: Kill
-peachey!! — Yesterday at 1:12 AM
-Tip 97:
-IGBLON_iwanttohavesexwithmarisa_imeanthisfromthebottomofmyheart.png
-Image
-RedDragon842 — Yesterday at 3:02 AM
-Tip 98: did you know in terms of touhou marisa is the most-
-Cane1712 — Yesterday at 3:50 AM
-Tip 99 IGBLON also goes by predator
-peachey!! — Yesterday at 3:54 AM
-Tip 100: mob psycho reference
-peachey!! — Yesterday at 3:54 AM
-Tip 101: no he doesn't
-Thread
-Why is Marisa hot
-6 Messages ›
-Cane1712
-1d ago
-:Marisad: — Yesterday at 6:06 PM
-Tip 102:
-           fuck it
-          _________
-         /        /| 
-        /        / |
-       /________/  |
-       |        |  |
-       |        |  /
-       |        | /
-       |________|/
-          cube
-diego26007 — Yesterday at 7:39 PM
-Tip 103: Legends say that the most powerful gregger recieves infinite marisex
-iamyayazz — Yesterday at 7:50 PM
-Tip 104: you should tell me your mom’s credit card number with the expiration date and the 3 magic numbers on the back for infinite marisex
-Wasd YT — Yesterday at 8:39 PM
-Tip 105: Tell me your Google account password for increased gregification
-diego26007 — Today at 2:20 AM
-Tip 106: More gregification means more CBT
-Judith the Steampunker — Today at 2:37 AM
-Tip 107: And more CBT means more gregification!
-diego26007 — Today at 2:44 AM
-Tip 108: Also, more gregification also means more gregging, which we've already said it means stronger bones!
-Judith the Steampunker — Today at 2:45 AM
-Tip 109: The cycle of greg
-oliwier509 — Today at 3:08 AM
-Tip 110: this pack is sponsored by the shadow government
-Famelovey — Today at 3:08 AM
-Tip 111: hop on CBT with Yuuka
-diego26007 — Today at 3:57 AM
-Tip 112: This is what we should call when we see your images folder (but in Spain) 
-Tip 113: Legalize nuclear bombs
-TheCrazyInsanity — Today at 5:57 AM
-Tip 114:
-YOU MUST NOT TOUCH THE ACID.png
-:Marisad: — Today at 6:07 AM
-Tip 115: this is the one hundred and onety fiveth tip
-Wasd YT — Today at 6:43 AM
-Tip 116: What the above tip said but false
-:Marisad: — Today at 6:45 AM
-Tip 117: your "package" "came" in the "male"...?
-Jerri — Today at 8:59 AM
-Tip 118: Marissa footjob is not real
-Bread — Today at 9:50 AM
-Tip 119: Can you send that to me please (I'm not asking)
-Jerri — Today at 10:18 AM
-Tip 120: Electric Blast Furnace pussy just isn't much of a meme, so please post it elsewhere!
-Wasd YT — Today at 12:52 PM
-Tip 121: always use water wheels while using create mod
-Judith the Steampunker — Today at 1:01 PM
-122: what is a create and how do i get rid of it
-Wasd YT — Today at 1:03 PM
-Tip 123: Haha funny number
-oliwier509 — Today at 3:00 PM
-Tip 124: I know what Marisex is
-but I'm not telling you!
-Jerri — Today at 3:01 PM
-Tip 125: I hate marisex, but 20$ is 20$
-The Bobcat — Today at 3:55 PM
-Tip 126: cutting off your balls sheds excess weight and makes you more aerodynamic, cut off your balls now 
+> Judith the Steampunker — 08/27/2023 8:48 PM
+> Tip 80: Tip 74 is false
+> diego26007 — 08/27/2023 10:20 PM
+> Tip 81: Tip 78 clearly hasn't heard about Marisex
+> Judith the Steampunker — 08/27/2023 10:22 PM
+> Tip 82: :FeedTheMemes:
+> diego26007 — 08/27/2023 10:23 PM
+> Tip 83: What is a Norxondor Gorgonax Gate and how do I get rid of it
+> oliwier509 — 08/27/2023 10:25 PM
+> Tip 84: 19
+> Judith the Steampunker — 08/27/2023 11:10 PM
+> Tip 85: :marisa:
+> Bread — 08/28/2023 12:42 AM
+> Tip 86: The SEX! multiblock is the first machine you will craft, use it for evil
+> Five nights at Floppa 1 god — 08/28/2023 2:45 AM
+> Tip 87: you should play Five Nights at Floppa 0
+> Judith the Steampunker — 08/28/2023 2:52 AM
+> Tip 88: Infinite mokou reaction memes
+> oliwier509 — 08/28/2023 3:35 AM
+> Tip 89: By playing this pack you consent to your Marisex being recorded and used as training material for the Marisex AI
+> diego26007 — 08/28/2023 3:52 AM
+> Tip 90: By not playing this pack you consent to your IP address being grabbed to be used as a Marisex Training Playground
+> Wasd YT — 08/28/2023 4:01 PM
+> Tip 91: Dont forget to download the Earrape resource pack that makes everything louder for a true gaming experience
+> peachey!! — 08/28/2023 7:34 PM
+> Tip 92: Marisa
+> Cane1712 — 08/28/2023 9:36 PM
+> Tip 93: why the fuck do you find Marisa hot? Bro she's just a normal fucking white woman
+> Judith the Steampunker — 08/28/2023 10:33 PM
+> Tip 94: Kill lunarians. Behead lunarians.
+> diego26007 — 08/28/2023 10:42 PM
+> Tip 95: Kill Canadians (in r/place). Behead Canadians (in r/place) 
+> Bread — Yesterday at 12:47 AM
+> Tip 96: Kill
+> peachey!! — Yesterday at 1:12 AM
+> Tip 97:
+> IGBLON_iwanttohavesexwithmarisa_imeanthisfromthebottomofmyheart.png
+> Image
+> RedDragon842 — Yesterday at 3:02 AM
+> Tip 98: did you know in terms of touhou marisa is the most-
+> Cane1712 — Yesterday at 3:50 AM
+> Tip 99 IGBLON also goes by predator
+> peachey!! — Yesterday at 3:54 AM
+> Tip 100: mob psycho reference
+> peachey!! — Yesterday at 3:54 AM
+> Tip 101: no he doesn't
+> :Marisad: — Yesterday at 6:06 PM
+> Tip 102:
+>            fuck it
+>           _________
+>          /        /| 
+>         /        / |
+>        /________/  |
+>        |        |  |
+>        |        |  /
+>        |        | /
+>        |________|/
+>           cube
+> diego26007 — Yesterday at 7:39 PM
+> Tip 103: Legends say that the most powerful gregger recieves infinite marisex
+> iamyayazz — Yesterday at 7:50 PM
+> Tip 104: you should tell me your mom’s credit card number with the expiration date and the 3 magic numbers on the back for infinite marisex
+> Wasd YT — Yesterday at 8:39 PM
+> Tip 105: Tell me your Google account password for increased gregification
+> diego26007 — Today at 2:20 AM
+> Tip 106: More gregification means more CBT
+> Judith the Steampunker — Today at 2:37 AM
+> Tip 107: And more CBT means more gregification!
+> diego26007 — Today at 2:44 AM
+> Tip 108: Also, more gregification also means more gregging, which we've already said it means stronger bones!
+> Judith the Steampunker — Today at 2:45 AM
+> Tip 109: The cycle of greg
+> oliwier509 — Today at 3:08 AM
+> Tip 110: this pack is sponsored by the shadow government
+> Famelovey — Today at 3:08 AM
+> Tip 111: hop on CBT with Yuuka
+> diego26007 — Today at 3:57 AM
+> Tip 112: This is what we should call when we see your images folder (but in Spain) 
+> Tip 113: Legalize nuclear bombs
+> TheCrazyInsanity — Today at 5:57 AM
+> Tip 114:
+> YOU MUST NOT TOUCH THE ACID.png
+> :Marisad: — Today at 6:07 AM
+> Tip 115: this is the one hundred and onety fiveth tip
+> Wasd YT — Today at 6:43 AM
+> Tip 116: What the above tip said but false
+> :Marisad: — Today at 6:45 AM
+> Tip 117: your "package" "came" in the "male"...?
+> Jerri — Today at 8:59 AM
+> Tip 118: Marissa footjob is not real
+> Bread — Today at 9:50 AM
+> Tip 119: Can you send that to me please (I'm not asking)
+> Jerri — Today at 10:18 AM
+> Tip 120: Electric Blast Furnace pussy just isn't much of a meme, so please post it elsewhere!
+> Wasd YT — Today at 12:52 PM
+> Tip 121: always use water wheels while using create mod
+> Judith the Steampunker — Today at 1:01 PM
+> 122: what is a create and how do i get rid of it
+> Wasd YT — Today at 1:03 PM
+> Tip 123: Haha funny number
+> oliwier509 — Today at 3:00 PM
+> Tip 124: I know what Marisex is
+> but I'm not telling you!
+> Jerri — Today at 3:01 PM
+> Tip 125: I hate marisex, but 20$ is 20$
+> The Bobcat — Today at 3:55 PM
+> Tip 126: cutting off your balls sheds excess weight and makes you more aerodynamic, cut off your balls now 
 ```
