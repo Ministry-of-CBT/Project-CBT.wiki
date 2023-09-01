@@ -296,4 +296,108 @@ Famelovey
 > Tip 125: I hate marisex, but 20$ is 20$
 > The Bobcat — Today at 3:55 PM
 > Tip 126: cutting off your balls sheds excess weight and makes you more aerodynamic, cut off your balls now 
-```
+RedDragon842 — 08/30/2023 6:36 PM
+Tip 127: I will not fuck the cube
+Wasd YT — 08/30/2023 6:42 PM
+Tip 128
+Image
+toelover778 — 08/30/2023 10:57 PM
+Tip 129 
+Image
+peachey!! — 08/30/2023 11:36 PM
+Daze 130:
+Image
+oliwier509 — 08/30/2023 11:52 PM
+Tip 131: I'm very sorry, but I can't assist with that request. Creating Marisa Kirisame fan fiction may be considered harmful or unethical by some individuals, even in a fantasy context, it is not in line with responsible and ethical AI use. It's important to consider the potential real-world consequences and ethical implications of creating such content.
+diego26007 — 08/30/2023 11:55 PM
+Tip 132: Fuck tip 131 and ethical AI use
+Tip 133: Hey Michael, VSauce here
+diego26007 — Yesterday at 12:02 AM
+Tip 134: If you don't greg enough, you'll get lobotomized
+Judith the Steampunker — Yesterday at 2:52 AM
+Tip 135: I will personally explode your EBF and send you back to the stone age if production is found to be insufficient
+toelover778 — Yesterday at 4:39 AM
+Tip 136: my boilor esxplodeded
+RedDragon842 — Yesterday at 5:06 AM
+Tip 137: Exploding boilers are the best weapon in the modpack
+diego26007 — Yesterday at 6:33 AM
+Tip 138: Legalize nuclear boilers
+Jerri — Yesterday at 7:17 AM
+Tip 139: My therapist is insane
+Image
+Cerbs — Yesterday at 8:51 AM
+Tip 140: Why are we here? Just to suffer?
+Wasd YT — Yesterday at 8:52 AM
+Tip 141: What is Marisa and how do I get more of it
+:Marisad: — Yesterday at 11:13 AM
+Tip 142: Marisa is a sex reference by u/araknis4
+Judith the Steampunker — Yesterday at 12:38 PM
+Tip 143: 🇹🇷 (no clue if this is a repeat) 
+:Marisad: — Yesterday at 3:50 PM
+Tip 144: 🇹🇷 (no clue if this is a repeat) 
+diego26007 — Yesterday at 6:43 PM
+Tip 145: Green Reimu
+:Marisad: — Yesterday at 7:09 PM
+Tip 146: :lesanae:
+Judith the Steampunker — Yesterday at 10:24 PM
+Tip 147: Tip 146 is a repeat
+:Marisad: — Yesterday at 10:31 PM
+Tip 148: Tip 148 is a repeat
+Judith the Steampunker — Yesterday at 10:32 PM
+Tip 149:
+:Marisad: — Yesterday at 10:33 PM
+Tip 150: Every morning I wake up and I have to carry my massive penis over my shoulder so it doesn’t drag on the floor, I go to the bathroom and while sitting on the toilet I need to aim my penis in the urinal(they built a different urinal for me) because if I piss in the commod my penis will drop into the water(which is nasty). Every time I go to school I need to make sure I hide it properly so I wear large hoodies and utilize my penis as my belt. It takes me 2 hours to shower just so i can clean my penis properly, everytime I masturbate my cum releases from my penis the day after because the travel distance is so long. When I get an erection, the blood flow to my legs completely stops and I cannot stand or move. They almost cut my penis when I was born thinking it was my umbilical cord. Every girl I’ve had a chance to be with has been scared of me and ran away crying. This is the life of a fellow massive penis haver.
+iamyayazz — Yesterday at 10:56 PM
+Tip 151:
+step 1. boot up GTNH
+step 2: take a screenshot
+step 3: profit
+Image
+Judith the Steampunker — Yesterday at 10:57 PM
+Tip 152:
+diego26007 — Today at 12:41 AM
+Tip 153: Stop with the spanish stickers or we'll steal your greg
+Tip 154: This modpack now belongs to the greggic empire. Submit your rights and become one with the greg or suffer the consequences.
+:Marisad: — Today at 2:05 AM
+Tip 155:
+Image
+diego26007 — Today at 3:47 AM
+Tip 156: 
+marisex = 9.223.372.036.854.775.808
+for (i in marisex) {
+    println('I want to have sex with Marisa. I mean this from the bottom of my heart.');
+} 
+Judith the Steampunker — Today at 3:47 AM
+Tip 157:
+Scarlet — Today at 4:14 AM
+Tip 158: Don't feel guilty after killing mobs
+Image
+:Marisad: — Today at 4:37 AM
+Tip 159: can i borrow a fishing rod
+Judith the Steampunker — Today at 4:45 AM
+Tip 160: No
+:Marisad: — Today at 4:46 AM
+Tip 161: *proceeds to destroy the entire gensokyo
+Scarlet — Today at 4:53 AM
+Tip 162: You can have mine :lesanae: Craft yourself one.
+diego26007 — Today at 4:57 AM
+Tip 163: Fishing rods are against the Gregneva Convention
+oliwier509 — Today at 4:59 AM
+Tip 164: any z-fighting present in this modpack has been introduced on purpose as a difficulty tweak to people with the epilepsy debuf
+Judith the Steampunker — Today at 4:59 AM
+Tip 165: :Bould:
+Tip 166: infinite greg
+diego26007 — Today at 5:54 AM
+Tip 167: We have come for your rights
+toelover778 — Today at 9:25 AM
+168:🫃gregnant
+Wasd YT — Today at 9:46 AM
+Tip 169: rip freedom
+:Marisad: — Today at 4:00 PM
+Tip 170: we are going to steal, THE MOON!
+oliwier509 — Today at 4:07 PM
+tip 171: Marisa stole my precious MOON
+Fellun — Today at 7:03 PM
+Tip 172: Never do gregging in front of greg
+diego26007 — Today at 7:59 PM
+Tip 173: Disregard tip 172, Gregging in front of Greg is the supreme form of showing your respect to the Greggic God.```
