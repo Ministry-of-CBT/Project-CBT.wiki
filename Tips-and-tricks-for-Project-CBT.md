@@ -400,4 +400,103 @@ tip 171: Marisa stole my precious MOON
 Fellun — Today at 7:03 PM
 Tip 172: Never do gregging in front of greg
 diego26007 — Today at 7:59 PM
-Tip 173: Disregard tip 172, Gregging in front of Greg is the supreme form of showing your respect to the Greggic God.```
+Tip 173: Disregard tip 172, Gregging in front of Greg is the supreme form of showing your respect to the Greggic God.
+Tip 174: I actually sound like Gru irl because of my accent
+Anthonity — 09/01/2023 8:24 PM
+Tip 175: get professional help
+oliwier509 — 09/01/2023 8:28 PM
+Tip 176: You should DM the creator of this pack and convince them to add your self-insert as canon
+Nrmot the dev — 09/01/2023 8:31 PM
+Tip 177: Tip Overflow. Also take a look at our official flowcharts if you want to progress beyond UV tier.
+Scarlet — 09/01/2023 8:59 PM
+Tip 178: Pretty obvious but adding it anyways
+
+Hbm's & Greg >>> Create 
+Anthonity — 09/01/2023 9:40 PM
+Tip 179: FUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCKFUCK
+Judith the Steampunker — 09/01/2023 9:50 PM
+Tip 180:
+Anthonity — 09/01/2023 11:28 PM
+Tip 181:  Hey, did you know that in terms of male human and female Pokémon breeding, Vaporeon is actually not the most compatible Pokémon for humans? This is a common and understandable misconception, however Vaporeon has it's human on Pokémon breedability outclassed by it's cousin evolution, Umbreon. Umbreon weights approximately 60 pounds, or around 27 kilograms, and is 3'3" tall (About a meter), making it not only large enough to appropriately handle human genitalia, but also light enough to easily be lifted, and promptly set back down repeatedly. It's relatively small size would also prove a tight entry, which is always a good thing. Umbreon also boasts an extremely impressive defensive stat spread. With it's combination of very high HP, Defense, and Special Defense stats, it can take a great pounding and come back for more! It's ability, Inner Focus, allows it to keep slamming attentively, without getting fatigued. Umbreon also has access to the ability Synchronize, which allows it to share it's current status with you, meaning you will receive all of the pleasure it feels COMBINED with all the pleasure you're getting from pounding this perfect breedable Pokémon. Umbreon also has the capability of seeing perfectly in pitch-black darkness, allowing it to effectively attend a midnight fornication session. Even if you do manage to drain Umbreon's energy with all the furious thrusts, it can recover very quickly with its access to the move Moonlight. Its black fur is also a giant positive attribute, allowing all the excretions you make to be easily seen all over its body. A great fun fact, Umbreon can excrete toxins in its sweat, which would in turn soak into your member and swell it up, making it even more sizable and sensitive. This would not only enhance the experience for you, but for your Umbreon as well (Which with Synchronize, ends up pleasing you exponentially more). Umbreon's wide movepool also supports the hypothesis that Umbreon is the best Pokémon to bre
+ed with. It can learn Payback, which doubles in power after the Pokémon is hit, meaning Umbreon with throw it back twice as hard as normally if you're hitting it good. Umbreon can also learn Guard Swap; it could give YOU its insane durability, and go crazy on you all night with your now massive endurance. Speaking of endurance, Umbreon also has access to Endure, making it practically immune to fatigue, it will always have energy left over. Charm is also within Umbreon's movepool, letting it be extremely seductive towards you, easily getting you in the mood. Umbreon can also use Taunt, in turn making you ONLY able to to attacking moves such as Slam, Pound, etc; none of that foreplay shit, right into the action. It also has access to Sleep Talk, giving it the ability to not only give consent in its sleep, allowing access to any of its ports and any time, but also move in it's sleep, making it an effective 24/7 fuckmate. Umbreon still has even more great moves that good to have while smashing, such as Quick Attack, allowing swift slams and bounces, which can have even greater power if Umbreon uses Curse beforehand. Curse would also raise Umbreon's defense, making it able to take powerful thrusting for almost any duration. Looking back, Umbreon's slightly small size ensures a gorilla grip cavity and easy physical manipulation. Its ungodly bulk allows it to take poundings for hours on end and resume after recovering with moonlight (Which works even better when it's sunny). It's access to the abilities Inner Focus and Synchronize allow it to unwaveringly throw it back and add all of its pleasure onto yours, effectively making it twice as amazing as any other Pokémon, or even FOUR TIMES, factoring in the doubled power of payback of course. All of this information in combination with its extremely useful movepool in the world of intercourse makes Umbreon the Pokémon most qualified to breed with humans; able to take dick of any shape, any size, in any position easily for ext
+ensive periods of time, while having the ability to return for even more mere seconds later.
+Judith the Steampunker — 09/01/2023 11:31 PM
+Tip 182:
+Leninus — 09/01/2023 11:39 PM
+Tip 183: Google en passant
+Judith the Steampunker — 09/01/2023 11:40 PM
+Tip 184: shut the fuck up
+Scarlet — 09/02/2023 2:01 AM
+Tip 185: Did gregtech turn my son gay? Since this gregtech mod came out, it has been corrupting the minds of my children. I am a mom of two sons, shane and ryland. shane keeps grabbing boilers from our kitchen and chasing ryland around the house with them, saying he is greg. ryland screams and calls him liquid concrete! I think liquid concrete is internet terminology for homosexual? Does ryland know something about shane that i don't? Is he a gay psychopath? Moms please give some advice, I do not want a greg son.
+oliwier509 — 09/02/2023 2:22 AM
+Tip 186:
+:Marisad: — 09/02/2023 4:40 AM
+Tip 187:
+Image
+Judith the Steampunker — 09/02/2023 6:00 AM
+Tip 188: pls rember that wen u feel scare or frigten never forget ttimes wen u feeled happy
+
+wen day is dark alway rember happy day :WenDayIsDarkAlwayRemberHappyDay:
+Judith the Steampunker — 09/02/2023 6:16 AM
+Tip 189: you will be thrown into a flux rift
+Jerri — 09/02/2023 6:47 AM
+Tip 190: fuck thaumcraft... just. just fuck you :Sob:
+oliwier509 — 09/02/2023 6:52 AM
+Tip 191: Remember to force recommend your friends to play project CBT! Bonus points if it's their first gregtech modpack, bonuser points if it's their first modpack
+Judith the Steampunker — 09/02/2023 6:53 AM
+Tip 192: i will insteall 92 copies of project CBT onto my each of my friends computers, they will no longer be able to do anything but greg
+Judith the Steampunker — 09/02/2023 10:04 AM
+Tip 193: I will also blow up their boilers
+Scarlet — 09/02/2023 2:59 PM
+Tip 194: Project CBT: Depression is not a bug, it's a feature! 
+ArturGG — 09/02/2023 5:31 PM
+Tip 195: грег
+blåhaj — 09/02/2023 5:33 PM
+Tip 196: take good care of your penís
+ArturGG — 09/02/2023 6:10 PM
+Tip 197: also try factorio pyanodon
+blåhaj — 09/02/2023 6:15 PM
+tip 198: cum cock and greg amogus bals amonglasinethylsussybakahighcetaneballs amonglamethylmvamine
+Scarlet — 09/02/2023 8:53 PM
+Tip 199: Gregius amogus claysussyus. You now have been cursed with eternal clay gathering
+Tip 200: Fuck you sideways!
+blåhaj — 09/02/2023 8:59 PM
+tip 201: meth
+Scarlet — 09/02/2023 9:27 PM
+Tip 202: Beware the dildo of consequences
+Image
+blåhaj — 09/02/2023 9:27 PM
+Tip 203: make automod your cum daddy
+Judith the Steampunker — Yesterday at 12:22 AM
+Tip 204: using cum as boiler coolant is a funny idea
+blåhaj — Yesterday at 1:13 AM
+tip 205: cum
+blåhaj — Yesterday at 5:04 AM
+tip 206: cum in every hole you find. just not the particle acceleration
+oliwier509 — Yesterday at 5:06 AM
+Tip 207: Don't liten to tip 206, you can break the glass ceilling! You should cum in the particle accelerator NOW!
+:Marisad: — Yesterday at 5:08 AM
+Tip 208: ᗜˬᗜ
+blåhaj — Yesterday at 5:08 AM
+tip 209:cum inside every hole you want, even the particle accelerator, just not in oliwier509
+Judith the Steampunker — Yesterday at 5:09 AM
+Tip 210: balls
+:Marisad: — Yesterday at 5:09 AM
+Tip 211: being retarded is exhausting, goodnight
+Judith the Steampunker — Yesterday at 5:10 AM
+Tip 212: accelerated cum is necessary for progression
+:Marisad: — Yesterday at 5:11 AM
+Tip 213: u-uuuwaaaa~ OmO i-i let my boifwendu do a cummy cum in my boipucccwie~!!! and he didn't wear a boicondom O////O a-a-am i gonna get boipreggers now?? 3: i is too young to be a boimother! >///< c-c-can i getsies a boibortion? uwu c-can i pay my boinecologist with my boipucccwie-wucie? O////< p-perhaps i could offer him my tasty boimilk uwu. o-or m-maybe i'll ask if he will accept a pint of my sticky boisyrup instead UwU
+Judith the Steampunker — Yesterday at 5:11 AM
+Tip 214: retard
+:Marisad: — Yesterday at 5:11 AM
+Tip 215: i will proceed to boil myself
+blåhaj — Yesterday at 5:12 AM
+tip 216: cum inside me daddy 
+Judith the Steampunker — Today at 1:18 PM
+Tip 217: R.I.P old tips 218-265 (some of the tips past 218 were miscounted for too, so it would have had to be deleted anyway)
+Tip 218: Does that mean any deleted tips get removed from the pack?
+Nrmot the dev — Today at 1:19 PM
+Tip 219: Yes. however, some tips have not been synced yet.
+Judith the Steampunker — Today at 1:19 PM
+Tip 220: i see
