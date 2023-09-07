@@ -500,3 +500,349 @@ Nrmot the dev — Today at 1:19 PM
 Tip 219: Yes. however, some tips have not been synced yet.
 Judith the Steampunker — Today at 1:19 PM
 Tip 220: i see
+blåhaj — 09/05/2023 4:58 PM
+tip 445: im here for cock and ball torture not brain and mind torture
+Judith the Steampunker — 09/05/2023 4:59 PM
+Tip 446: that shit look like the battlepass
+Scarlet — 09/05/2023 4:59 PM
+Tip 447: *Touhouture🤓☝️
+blåhaj — 09/05/2023 4:59 PM
+tip 448: i dont watch anime you cum donkey
+Judith the Steampunker — 09/05/2023 4:59 PM
+Tip 449: shut the fuck up
+Scarlet — 09/05/2023 5:00 PM
+Tip 450: bro called touhou an anime ⚠️:boiler_exploded: :acidic: ⚠️
+Judith the Steampunker — 09/05/2023 5:01 PM
+Tip 451: kill that mf
+blåhaj — 09/05/2023 5:12 PM
+tip 452: you lost your cum priveliges for a day
+Nrmot the dev — 09/05/2023 5:32 PM
+Tip 453: [META] This is a meta tip for tips-and-tricks-projectcbt. This channel is 220+ tips ahead of the one on the wiki. A cooldown of 5 seconds will be applied to this channel.
+blåhaj — 09/05/2023 5:45 PM
+tip 454: pipe bomb
+Scarlet — 09/05/2023 6:01 PM
+Tip 455: 5 SECONDS?! NooOooOoOo that is way too much 😭
+blåhaj — 09/05/2023 6:06 PM
+tip 456: make surr to build a 15x15x15 base so fbi doesnt spawn and fucking murder you
+Blue — 09/05/2023 7:16 PM
+tip 457: womp womp
+Roboman01851 — 09/05/2023 7:17 PM
+Tip 458: Did you hear that? it's the demons in the wall
+iamyayazz — 09/05/2023 7:19 PM
+Tip 459: I have dementia
+Tip 460: I have dementia
+Tip 461: why did I post the same tip twice
+Tip 462: I have dementia
+:Marisad: — 09/05/2023 7:22 PM
+Tip 463:
+🌕🌕🌕🌕🌕🌕🌕🌕
+🌕🌕🌕🌕🌕🌕🌕🌕
+🌕🌕🌕🌕🌘🌑🌒🌕
+🌕🌕🌕🌘🌑🌑🌑🌓
+🌕🌕🌖🌑👁️🌑👁️🌓
+🌕🌕🌗🌑🌑🌑🌑🌔
+🌕🌕🌘🌑🌑🌑🌒🌕
+🌕🌕🌘🌑🌑🌑🌓🌕
+🌕🌕🌘🌑🌑🌑🌔🌕
+🌕🌕🌘🌔🌘🌑🌕🌕
+🌕🌖🌒🌕🌗🌒🌕🌕
+🌕🌗🌓🌕🌗🌓🌕🌕
+🌕🌘🌔🌕🌗🌓🌕🌕
+🌖🌑🌔🌕🌗🌓🌕🌕
+Scarlet — 09/05/2023 7:24 PM
+Tip 464: Uranium can be enriched by separating isotopes of uranium with lasers. Molecules can be excited by laser light; this is called photoexcitation.  Lasers can increase the energy in the electrons of a specific isotope, changing its properties and allowing it to be separated.
+
+In general, the enrichment process entails using three major systems, which are the laser systems, optical systems, and separation module system. Tunable lasers can be developed to deliver a highly monochromatic light (light of a single-color). The light from these lasers can photo-ionize a specific isotopic species while not affecting other isotopic species. The affected species is then chemically changed, which enables the material to be separated. The laser separation technology developed by DOE used a uranium metal alloy as its feed material, while the Separation of Isotopes by Laser Excitation (SILEX) method uses UF6 as the feed material.
+iamyayazz — 09/05/2023 7:26 PM
+Tip 465: we do not talk about Reimu
+rainbuu the idiot — 09/05/2023 7:28 PM
+Tip 466: mekanism fission reactor :acidic:
+Scarlet — 09/05/2023 7:28 PM
+Tip 467: To create a Dyson sphere, the choice of materials depends on its distance from the central star and whether it needs to rotate. The material must withstand the star's radiation and dissipate the absorbed energy. Aluminum is a good conductor but weakens above 150°C, requiring a larger sphere. Titanium and nickel have better strength at high temperatures. If the sphere rotates, it needs to withstand centrifugal forces, which increase towards the equator. A non-rotating sphere could be thin and permeable to the solar wind. However, constructing any type of sphere would require an immense amount of material.
+
+Considering a titanium sphere, a 1 cm thickness would require 2.83×10^20 m^3 of titanium, equivalent to 283 Earth volumes. Reducing the thickness to 1 mm would only require 2.83 Earth volumes. Alternatively, combining materials like iron, nickel, silica, and alumina from celestial bodies could create a honeycomb structure. This sphere could be equipped with solar cells on the inside and lasers on the outside for various purposes.
+
+However, a Dyson swarm consisting of AI-controlled solar power stations is a more feasible solution. These stations can be built by AI-controlled space factories in the Asteroid Belt, using materials gathered by autonomous robot miners. The power stations are directed to appropriate orbits and transmit power via microwaves or lasers to habitats, factories, colonies, and other entities. This approach eliminates the need for a massive sphere and allows for flexibility in power distribution.
+
+As the Sun expands into a Red Giant, humanity may relocate to moons of Jupiter or Saturn and other distant habitats to survive. The focus shifts from constructing a sphere to developing an efficient and adaptable network of AI-controlled solar power stations.
+Tip 468: The swarm will most likely be a sphere with radius 150 million km (radius of Earth orbit) A≈2.83×10^17 km^2 (x 10^23 m^2)
+rainbuu the idiot — 09/05/2023 7:31 PM
+Tip 469: scarlet where tf are you finding these
+Scarlet — 09/05/2023 7:31 PM
+Tip 470: Herobrine sent them to me on WhatsApp
+oliwier509 — 09/05/2023 7:36 PM
+Tip 471: You should deactivate your Windows ⛈️ NOW ⛈️ 
+Scarlet — 09/05/2023 7:37 PM
+Tip 472: Average MacOS user above me
+oliwier509 — 09/05/2023 7:38 PM
+Tip 473: Ackchyually I use linux 🤓
+Scarlet — 09/05/2023 7:40 PM
+Tip 474:
+Image
+Tip 475: Anyways, A Fusion reactor would at it's minimum possible He production be from fusing ordinary 1H to 4He, which isn’t practical but would provide about 28 MeV per He. The more practical Deuterium–tritium fusion produces 17.6 MeV per He. That is (17.6 MeV/He atom)(1.602×10−19 J/eV)(6.02×1023 atoms/mol)(1 mol/4.00 g He)=424 billion J/g He
+.
+
+A typical 1 gigawatt power plant at say  ϵ=
+  50% thermal efficiency to final electric power would then produce (109 J/s)/ϵ/(4.24×1011 J/g)=4.7 mg He/second
+. At 100% duty that would be 407 grams per day, or 2300 liters at atmospheric pressure.
+
+So a large urban power plant would fill a few thousand helium balloons per day. <---(Not very Greg, expected more)
+
+Global electric power production is just over 25 million gigawatt hours/yr or about 2900 of the above power plants at 100% usage. If those replaced all electric power sources, they would generate about 2.5 billion liters/yr of helium. That is 1.8% of current annual industrial helium supply from natural gas wells, which itself is a fraction of the total that escapes directly to the atmosphere before being used.
+
+Any reasonable fraction of global energy from fusion plants would add well under 1% to current helium venting to the atmosphere. 
+Regian — 09/05/2023 7:58 PM
+Tip 476: cum cock sex cock dildo balls cock cum balls piss penis
+iamyayazz — 09/05/2023 8:37 PM
+Tip 477: I use arch btw
+Wasd YT — 09/05/2023 9:43 PM
+Tip 478: Always use optifine for a FPS boost🤓, in fact a lot of Modpacks actually recommend you get optifne 
+Scarlet — 09/05/2023 9:50 PM
+Tip 479: ... I wish to not answer the above question or interact with it
+
+Without fast rendering it works fine ig, it adds like 1 fps 
+oliwier509 — 09/05/2023 9:58 PM
+Tip 480: I've been scrolling through the tip list for the past 20 minutes and I still can't find who the fuck asked
+blåhaj — 09/05/2023 10:19 PM
+tip 481: cum and cock balls
+Scarlet — 09/05/2023 10:27 PM
+Tip 482: Your mom last night did
+Tip 483: 'Your mom' is a machine that is accessible in the late UHV chapter. It is a multiblock structure which has to be at least 100 x 100 x 100 of the heaviest block in the modpack. 'Your mom' is used to produce the 'intellectually disabled ingot' it can be used as fuel to smelt and burn items including liquids
+blåhaj — 09/05/2023 11:00 PM
+tip 484: gawk gawk 9000
+Judith the Steampunker — Yesterday at 12:06 AM
+Tip 485: :funky_cirno3:
+Scarlet — Yesterday at 12:22 AM
+Tip 486: The speed of light is 3 x 10⁸ m/s
+
+And that is absolutely 100% accurate, with no measurement errors.
+
+If you finish CBT your neurons will fire at 3 x 10⁹ m/s 
+Scarlet — Yesterday at 12:40 AM
+Tip 487: To construct a Wave Equation for a Particle with Mass we need a wave equation operator that, when it operates on a plane wave, yields
+
+E2=c2p2+m20c4
+ 
+Writing the plane wave function
+
+φ(x,t)=Aeiℏ(px−Et)
+ 
+where A is a constant, we find we can get  E2=c2p2+m20c4
+  by adding a constant (mass) term to the differentiation terms in the wave operator:
+
+(∂2∂x2−1c2∂2∂t2−m20c2ℏ2)Aeiℏ(px−Et)=−1ℏ2(p2−E2c2+m20c2)Aeiℏ(px−Et)=
+Tip 488: 
+> Write highly complex tips
+> Make the modpack seem too hard
+> Find out the tips are useless
+> Stonks
+oliwier509 — Yesterday at 2:22 AM
+Tip 489: Disregard tip 488, knowing every tip here by heart is crucial to playing this modpack
+Scarlet — Yesterday at 2:24 AM
+Tip 490: tip 489 is telling the truth, my account got hacked by herobrine and wrote tip 488😨🥶
+Judith the Steampunker — Yesterday at 3:31 AM
+Tip 491: Kill lunarians. Behead lunarians.
+oliwier509 — Yesterday at 5:15 AM
+Tip 492: ALL THE FUCKING SONS OF MEKANISM WORKING AT SAMSUNG, STOP FUCKING TURNING OFF "SENSORS OFF" IN EVERY UPDATE YOU RELEASE YA CUNTS
+Bread — Yesterday at 7:45 AM
+Tip 493: I leave for 5 seconds and we are at tip 492
+Judith the Steampunker — Yesterday at 12:01 PM
+Tip 494: true
+Tip 495: :cirnoamogus:
+Tip 496: who is even in charge of updating the tips and tricks list on the github page
+Tip 497: this is what will happen to your base (i am too lazy to edit the tiktok bits out) 
+Tip 498:
+Judith the Steampunker — Yesterday at 12:08 PM
+Tip 499: https://tenor.com/view/scout-tf2-dance-irony-reddit-gif-18163307
+Tip 500: infinite mokou reaction memes pt. 6
+Tip 501: we are now over halfway to 1000 tips
+Judith the Steampunker — Yesterday at 12:21 PM
+Tip 502:
+Tip 503: :idk_who_tf_this_is:
+Catty — Yesterday at 12:27 PM
+Tip 504: 
+https://tenor.com/view/kaguya-houraisan-kaguya-houraisan-exploding-bald-gif-9033487130630177120
+Judith the Steampunker — Yesterday at 12:58 PM
+Tip 505: games
+Tip 506:  @Catty do you have the version with a bald mokou
+Catty — Yesterday at 1:44 PM
+Tip 507:
+Image
+Judith the Steampunker — Yesterday at 2:13 PM
+Tip 508: the one where her hair disappears in an explosion
+Catty — Yesterday at 2:25 PM
+Tip 509: (can't find original pic)
+Image
+Scarlet — Yesterday at 2:31 PM
+Tip 510: Cirno day is rapidly approaching and can't do anything about it
+Tip 511: To solve a Schrodinger's equation and wavefunction collapse we have to use the wavefunction of a free particle of mass  m
+  satisfies
+ψ(x,t)=∫∞−∞ψ¯(k)ei(kx−ωt)dk,(2.12.1)
+where  ψ¯(k)
+  is determined by  ψ(x,0)
+ , and
+ω(k)=ℏk22m.(2.12.2)
+It follows from Equation ([e2.78]) that
+∂ψ∂x=∫∞−∞(ik)ψ¯(k)ei(kx−ωt)dk,(2.12.3)
+and
+∂2ψ∂x2=∫∞−∞(−k2)ψ¯(k)ei(kx−ωt)dk,(2.12.4)
+whereas
+∂ψ∂t=∫∞−∞(−iω)ψ¯(k)ei(kx−ωt)dk.(2.12.5)
+Thus,
+i∂ψ∂t+ℏ2m∂2ψ∂x2=∫∞−∞(ω−ℏk22m)ψ¯(k)ei(kx−ωt)dk=0,(2.12.6)
+where use has been made of the dispersion relation ([e2.79]). Multiplying through by  ℏ
+ , we obtain
+iℏ∂ψ∂t=−ℏ22m∂2ψ∂x2.(2.12.7)
+This expression is known as Schrödinger’s equation, because it was first introduced by Erwin Schrödinger in 1926 . Schrödinger’s equation is a linear, second-order, partial differential equation that governs the time evolution of a particle wavefunction, and is generally easier to solve than the integral equation ([e2.78]).
+
+Of course, Equation ([e2.84]) is only applicable to freely-moving particles. Fortunately, it is fairly easy to guess the generalization of this equation for particles moving in some potential  V(x)
+ . It is plausible, from Equation ([e2.80]), that we can identify  k
+  with the differential operator  −i∂/∂x
+ . Hence, the differential operator on the right-hand side of Equation ([e2.84]) is equivalent to  ℏ2k2/(2m)
+ . But,  p=ℏk
+ . Thus, the operator is also equivalent to  p2/(2m)
+ , which is just the energy of a freely-moving particle. However, in the presence of a potential  V(x)
+ , the particle’s energy is written  p2/(2m)+V
+ . Thus, it seems reasonable to make the substitution
+Judith the Steampunker — Yesterday at 2:47 PM
+Tip 512: thanks
+Tip 513: cirno day is in 3 days 
+Image
+Scarlet — Yesterday at 2:51 PM
+Tip 514: funky day 🥶🥵🥶🥶🥶
+Judith the Steampunker — Yesterday at 2:53 PM
+Tip 515: frozen frog cubes
+Tip 516: :epok:
+:Marisad: — Yesterday at 5:36 PM
+Tip 517: in this video, me and this cute marisa kirisame will have hardcore anal marisex. will i cum inside her adorable tight asshole before i reach LuV? also according to youtube statistics only 15% of the people who watch my videos are subscribed, so if you end up liking the video consider subscribing, it’s free and you can always subscribe later. enjoy the video.
+Wasd YT — Yesterday at 5:39 PM
+Tip 518: Fuck automod and always 1984 it
+oliwier509 — Yesterday at 9:22 PM
+Tip 519: As per company policy, your balls will be confiscated if gregging is found insufficient
+Judith the Steampunker — Yesterday at 9:23 PM
+Tip 520: your base will also get drone striked
+Scarlet — Yesterday at 10:09 PM
+Tip 521: How fast would it need to go for its relativistic kinetic energy to exceed its rest mass energy?
+
+Kinetic energy is given by  K=(γ−1)mc2
+  where  γ=1−v2/c2−−−−−−−−√
+  is the Lorentz factor. (You can show, by Taylor expanding to 2nd order, that this expression reduces to the usual Newtonian kinetic energy  mv2/2
+  under non-relativistic regimes, i.e.  v≪c
+ .) So we need  γ>2
+  — in other words, our rock has to be moving at more than 86.6% of the speed of light.
+
+In practice it doesn’t have to be anywhere near that high to be more powerful than an antimatter bomb of equivalent mass, because the bomb obviously won’t be made of pure antimatter.
+
+Does anything in the universe actually move that fast? Boy, plenty! Cosmic rays are usually protons (89% of them according to Mewaldt’s introductory article on them), which have a rest mass of 938 MeV; most galactic cosmic rays have energies between 100–10,000 MeV. The record-setting protons at the Large Hadron Collider have a preposterous  γ=6930
+ , meaning that if we somehow managed to accelerate an impactor to that speed it’d explode on impact with nearly 7,000 times the energy of an equivalent mass of pure antimatter. Out there in the great intergalactic beyond the highest-energy cosmic rays move faster still: the Oh-My-God particle for instance had a mind-blowing  γ=3.2×1011
+  when it hit the Fly’s Eye detector in Dugway Proving Ground, Utah, US, on 15 October 1991.
+Tip 522: Build a living nuclear reactor and call it okuu 
+Image
+:Marisad: — Today at 2:30 AM
+Tip 523:
+Image
+Mia — Today at 3:11 AM
+Tip 524: if you have a gf try this (Im going to)
+:Marisad: — Today at 3:23 AM
+Tip 525: my gf left me after i took my pills
+Scarlet — Today at 3:24 AM
+Tip 526: I now will post about some weird quantum calculation again and no one will stop me. Yes, this is a threat
+:Marisad: — Today at 3:25 AM
+Tip 527: the tip below is gay
+oliwier509 — Today at 3:28 AM
+Tip 528: Dying
+Scarlet — Today at 3:31 AM
+Tip 529: Heisenberg’s Uncertainty Principle is according to the analysis contained in the previous two sections, a particle wave-packet that is initially localized in  x
+ -space with characteristic width  Δx
+  is also localized in  k
+ -space with characteristic width  Δk=1/(2Δx)
+ . However, as time progresses, the width of the wave-packet in  x
+ -space increases, while that of the wave-packet in  k
+ -space stays the same. [After all, our previous analysis obtained  ψ(x,t)
+  from Equation ([e2.56]), but assumed that  ψ¯(k)
+  was given by Equation ([e2.51]) at all times.] Hence, in general, we can say that
+ΔxΔk≳12(2.11.14)
+Furthermore, we can think of  Δx
+  and  Δk
+  as characterizing our uncertainty regarding the values of the particle’s position and wavenumber, respectively.
+
+A measurement of a particle’s wavenumber,  k
+ , is equivalent to a measurement of its momentum,  p
+ , because  p=ℏk
+ . Hence, an uncertainty in  k
+  of order  Δk
+  translates to an uncertainty in  p
+  of order  Δp=ℏΔk
+ . It follows from the previous inequality that
+ΔxΔp≳ℏ2(2.11.15)
+This is the famous Heisenberg uncertainty principle, first proposed by Werner Heisenberg in 1927 . According to this principle, it is impossible to simultaneously measure the position and momentum of a particle (exactly). Indeed, a good knowledge of the particle’s position implies a poor knowledge of its momentum, and vice versa. Note that the uncertainty principle is a direct consequence of representing particles as waves.
+:Marisad: — Today at 3:31 AM
+Tip 530: the tip above is gay
+Scarlet — Today at 3:31 AM
+Tip 531:
+Image
+:Marisad: — Today at 3:32 AM
+Tip 532: can confirm thats me
+Scarlet — Today at 3:32 AM
+Tip 533: The good ending
+:Marisad: — Today at 3:35 AM
+Tip 534: w-where are all the m-men?? i need men! 
+Scarlet — Today at 3:42 AM
+Tip 535: Use this tip and use it to attract men "Gas centrifuge enrichment is the current process by which commercial enrichment is being performed in the United States.  UF6 gas is placed in a gas centrifuge cylinder and rotated at a high speed. This rotation creates a strong centrifugal force so that the heavier gas molecules (UF6 containing U238 atoms) move towards the outside of the cylinder. The lighter gas molecules (containing U235) collect closer to the center. The stream that is slightly enriched in U235 is withdrawn and fed into the next centrifuge; the next higher stage. The slightly depleted stream (with a lower concentration of U235) is recycled back into the next lower stage.
+
+A gas centrifuge facility contains long lines of many rotating cylinders. These cylinders are connected in both series and parallel formations. Centrifuge machines are interconnected to form trains and cascades. At the final withdrawal point, the UF6 is enriched to the desired amount." 
+Judith the Steampunker — Today at 3:10 PM
+Tip 536:
+:Marisad: — Today at 3:22 PM
+Tip 537: 8==D ( . )( . ) 
+Scarlet — Today at 3:44 PM
+Tip 538: I hope this helps you understand it<3 "Uranium found in nature consists largely of two isotopes, U-235 and U-238. The production of energy in nuclear reactors is from the 'fission' or splitting of the U-235 atoms, a process which releases energy in the form of heat. U-235 is the main fissile isotope of uranium.Natural uranium contains 0.7% of the U-235 isotope. The remaining 99.3% is mostly the U-238 isotope which does not contribute directly to the fission process (though it does so indirectly by the formation of fissile isotopes of plutonium). Isotope separation is a physical process to concentrate (‘enrich’) one isotope relative to others. Most reactors are light water reactors (of two types – PWR and BWR) and require uranium to be enriched from 0.7% to 3-5% U-235 in their fuel. This is normal low-enriched uranium (LEU). There is some interest in taking enrichment levels to about 7%, and even close to 20% for certain special power reactor fuels, as high-assay LEU (HALEU).Uranium-235 and U-238 are chemically identical, but differ in their physical properties, notably their mass. The nucleus of the U-235 atom contains 92 protons and 143 neutrons, giving an atomic mass of 235 units. The U-238 nucleus also has 92 protons but has 146 neutrons – three more than U-235 – and therefore has a mass of 238 units."
+diego26007 — Today at 4:00 PM
+Tip 539: Do like Okuu and shove an U-235 rod up your arse
+Tip 540: Cirno day is in 2 days
+Tip 541: GregoriusT is love. GregoriusT is life.
+Wasd YT — Today at 4:13 PM
+Tip 542: What is the FBI and why are they breaking into my house
+The Bobcat — Today at 4:28 PM
+Tip 543: taxes are a scam. invest in claymore and blow those IRS agents to bits
+Scarlet — Today at 5:08 PM
+Tip 544: Thanks! as a femboy, I approve of this tip as being informative and very reasonable :TenshiApproved: 
+:Marisad: — Today at 6:06 PM
+Tip 545: omg femboy hiii
+diego26007 — Today at 7:14 PM
+Tip 546: Glad It helped tip 544!
+Tip 547: Taxes are used to maintain our supreme leaders, GregoriusT and Marisex
+Wasd YT — Today at 7:15 PM
+Tip 548: As my good friend once said, always use fanboy posture
+Judith the Steampunker — Today at 8:09 PM
+Tip 549: 
+Judith the Steampunker — Today at 8:16 PM
+Tip 550: :idk_who_tf_this_is:
+Tip 551: infinite mokou reaction memes pt. 7
+Scarlet — Today at 8:18 PM
+Tip 552: ah I see you are having trouble understanding the normalization constant  ψ0, let me help you with that.
+Tip 553: In order to determine the normalization constant  ψ0
+ , we simply substitute Equation ([e3.5]) into Equation ([e3.4]) to obtain
+|ψ0|2∫∞−∞e−(x−x0)2/(2σ2)dx=1.(3.2.4)
+Changing the variable of integration to  y=(x−x0)/(2–√σ)
+ , we get
+|ψ0|22–√σ∫∞−∞e−y2dy=1.(3.2.5)
+However ,
+∫∞−∞e−y2dy=π−−√,(3.2.6)
+which implies that
+|ψ0|2=1(2πσ2)1/2.(3.2.7)
+Hence, a general normalized Gaussian wavefunction takes the form
+
+ψ(x)=ei φ(2π σ2)1/4e−(x−x0)2/(4σ2),(3.2.8)
+where  φ
+  is an arbitrary real phase-angle.
+
+It is important to demonstrate that if a wavefunction is initially normalized then it stays normalized as it evolves in time according to Schrödinger’s equation.
+Judith the Steampunker — Today at 8:19 PM
+Tip 554:
+Scarlet — Today at 8:19 PM
+Tip 555: :SurprisedBirb:
+Nrmot the dev — Today at 8:20 PM
+Tip 556: Is this ChatGregPornTorture?
+Scarlet — Today at 8:20 PM
+Tip 557: it's from a website's quantum mechanics library
