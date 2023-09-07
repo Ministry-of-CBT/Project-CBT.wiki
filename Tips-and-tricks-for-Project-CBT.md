@@ -500,6 +500,355 @@ Nrmot the dev — Today at 1:19 PM
 Tip 219: Yes. however, some tips have not been synced yet.
 Judith the Steampunker — Today at 1:19 PM
 Tip 220: i see
+Nrmot the dev — 09/04/2023 1:23 PM
+Tip 221: Project CBT wiki where all the current tips stored has been updated. https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT (tips with images may not be included in Project CBT)
+GitHub
+[Tips and tricks for Project CBT](https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT)
+Project CBT - The go-to modpack if you want to destroy your sanity, with cringe and bullshit torture - Ministry-of-CBT/Project-CBT
+Tips and tricks for Project CBT
+Judith the Steampunker — 09/04/2023 1:24 PM
+Tip 222: will tips with ascii and text walls be included?
+Nrmot the dev — 09/04/2023 1:24 PM
+Tip 223: yes.
+Judith the Steampunker — 09/04/2023 1:24 PM
+Tip 224: awesome
+Anthonity — 09/04/2023 2:16 PM
+Tip 225: I'm literally driving, but uhm I'm in Oregon 🗿🗿🗿
+blåhaj — 09/04/2023 4:19 PM
+tip 226: gayballs
+garfie — 09/04/2023 4:30 PM
+tip 227:
+Image
+Judith the Steampunker — 09/04/2023 4:33 PM
+Tip 228: :trollface:
+blåhaj — 09/04/2023 4:33 PM
+tip 229: big oily black men
+Judith the Steampunker — 09/04/2023 4:47 PM
+Tip 230: no more concrete for you
+blåhaj — 09/04/2023 4:57 PM
+tip 231: jokes on you i made my own and it tasted way better. i even creampied it
+Judith the Steampunker — 09/04/2023 4:59 PM
+Tip 232: i will bomb a hospital
+blåhaj — 09/04/2023 5:00 PM
+tip 233: too late, obama beat you to it
+Judith the Steampunker — 09/04/2023 5:00 PM
+Tip 234: i hate obama
+blåhaj — 09/04/2023 5:00 PM
+tip 235: cum
+Judith the Steampunker — 09/04/2023 5:00 PM
+Tip 236: pipe bomb
+blåhaj — 09/04/2023 5:01 PM
+tip 237: cocaína colombiana
+Judith the Steampunker — 09/04/2023 5:01 PM
+Tip 238: infinite mokou reaction memes pt. 2
+blåhaj — 09/04/2023 5:02 PM
+tip 239: big cock and also balls
+Snek — 09/04/2023 5:43 PM
+tip 240: you should get a DN reactor as soon as possible
+blåhaj — 09/04/2023 5:55 PM
+tip 241 explode some boilers to get rid of people you dont like
+oliwier509 — 09/04/2023 6:21 PM
+Tip 242: He who fucks up the tip chain in ⁠tips-and-tricks-projectcbt shall have their balls stolen and marisex privledges revoked
+blåhaj — 09/04/2023 7:05 PM
+tip 243:if you fuck up the tip chain i steal all your concrete and cum
+The Bobcat — 09/04/2023 7:16 PM
+Tip 244: fortnite amogus burger
+blåhaj — 09/04/2023 7:20 PM
+tip 245: go to fortniteburger.com you wont regret it
+oliwier509 — 09/04/2023 7:26 PM
+Tip 246: ALL THE FUCKING SON OF THE MECHANISM, WHO WAS RAISED WITH THE MIDDLE OF THE HEAVEN, THE BRAIN IN THE TERRITORY OF THE REAL TECHNOLOGY, and I don't care that it is oversimplified in many aspects, this does not stop you. dickheads, don't make a complete and order of fucking, for which you will need to do more than 20 hours of rape or below that order. ALL UNCERTAIN MONKEYS, WHO HAVE NOT EVEN READ TWO VERSE VERSE OR CRIMINATED JEI, WORTH THE QUESTION INSUL- 5 SECOND QUESTION, QUESTIONS IN SER. AND ALL THE OTHER DEGENERATES WHO HAVE ONLY LOW LOW IQ TO THIS CONVERSATION WE MUST COME PATIENCE IN THAT. With this message I appeal to you for my hatred. You species are at the very bottom of the GT community... Well, I'm sorry to say that the GT community, even the managers of RLCraft, SevTech, SF4 and other garbage, do not have such. low IQ This is not even my idea, which I have to return every time I inevitably want to make a hole in the wall, using some head. Every single word in this post is about sizes better thought out than your average thought process when shitposting in this chat. You are mentally weak. You are incapable of merely reading information that has been designed FOR and FOR YOU. Not to mention tasks that require real planning (basic planning, math). You are the brain that is stuck in a numb state. I don't dare to judge someone because I don't know something, but I don't want to learn and I suggest that you ask me every 2 minutes, especially when it provides all the topics of names, even NEI or the manual, which does not explain EVERYTHING but explains it exactly. you can see the rest quite easily. From the days of the "first modpack" there was nothing but terrible wikis and English forums, which I had no access to at least because I didn't know English. You don't care about the work of the devs. Who will rush him all the work for? I'm going to say that it's the head of most packs to make GT more accessible and it seems to be a great "first" modpack
+Tip 247: Weren't you supposed to be good at looking like your mother?!
+Wasd YT — 09/04/2023 7:48 PM
+Tip 248: always remember to Greg before leaving your house, or Marisa will come to you and forfeit your existence
+blåhaj — 09/04/2023 8:02 PM
+tip 249:mari
+tip 250:sex
+Scarlet — 09/04/2023 9:10 PM
+Tip 251: What does the CBT stand for? Obviously Cognitive-Behaviour-Touhouerapy.
+
+I myself am talking from experience. All my anxieties and mental illnesses flew away after only once opening project CBT. The carefully balanced mobs and FBI raids always bring warmth to my heart. The outstanding quests with their extraordinarily set up story behind it is the pure perfection of Minecraft modding and can benefit you in every aspect of your life. :TenshiApproved: 
+blåhaj — 09/04/2023 9:45 PM
+tip 252: enjoy your cbt session
+The Bobcat — 09/04/2023 9:56 PM
+Tip 253: the dildo of consequences rarely arrives lubed
+blåhaj — 09/04/2023 9:58 PM
+tip 255: shove a cucumber in your balls for great cbt and cum 
+RedDragon842 — 09/05/2023 2:19 AM
+tip 256: 256 is the same as 4 stacks
+tip 257: yes, these will be added to the modpack via the tips mod
+blåhaj — 09/05/2023 2:33 AM
+tip 258: big oily men cumming and creaming like a dildo but better
+oliwier509 — 09/05/2023 3:15 AM
+Tip 259: This pack will fry your computer if any trace of you having a twitter account is found
+kovreee — 09/05/2023 3:16 AM
+tip 260: read this and consider https://www.catholic.org/prayers/prayer.php?p=682
+Catholic Online
+An Exorcism Prayer - Warning: To be said by a Priest only - Prayers...
+This is a prayer against Satan and his rebellious angels. It was published by the Order of His Holiness Pope Leo XIII. This simple prayer must be said by a priest only. The term 'exorcism'' does NOT always denote a solemn exorcism involving a person possessed by the devil. In general, the ...
+Image
+Judith the Steampunker — 09/05/2023 3:52 AM
+Tip 261: infinite mokou reaction memes pt. 3
+Judith the Steampunker — 09/05/2023 4:21 AM
+Tip 262: life is gregtech
+Monstro do extintor — 09/05/2023 4:22 AM
+Tip 263: It's not about being stuck, it's about the homes in the way there
+Judith the Steampunker — 09/05/2023 4:24 AM
+Tip 263.1: :greg: 
+blåhaj — 09/05/2023 4:41 AM
+tip 264: big juicy balls
+ZeldaLord — 09/05/2023 4:47 AM
+Tip 265: Keep yourself safe
+blåhaj — 09/05/2023 5:13 AM
+tip 266: make sure you keep a vibrator, dildo, and a cum bucket near you for optimal cbt experience
+Judith the Steampunker — 09/05/2023 5:34 AM
+Tip 267: Rutherfordium has an isotope with the number 267
+blåhaj — 09/05/2023 5:46 AM
+tip 268:cock and balls
+tip 269: cum
+Regian — 09/05/2023 5:47 AM
+tip 270: dildo @everyone
+I tried.
+blåhaj — 09/05/2023 5:47 AM
+tip 271: handle your balls well and dont damage them too much with your dildo
+Nrmot the dev — 09/05/2023 5:48 AM
+tip 272: automod is the actual big brother
+blåhaj — 09/05/2023 5:49 AM
+tip 273: automod has a small cock that doesn't cum
+Regian — 09/05/2023 5:50 AM
+tip 274: Nrmot it is 5:50 AM in your location in Cebu, Philippines. Go to sleep.
+blåhaj — 09/05/2023 5:50 AM
+tip 275: amonglasinethylsussybakahighcetaneballs 
+tip 276: 100,000,001 is divisible by 17
+Nrmot the dev — 09/05/2023 5:53 AM
+tip 277: Me when I forget to change my online status :trol:
+blåhaj — 09/05/2023 5:53 AM
+tip 278: tetraacetyldinitrosohexaazaisowurtzitane makes a great dildo
+Regian — 09/05/2023 5:54 AM
+Tip 279: Wurzel 2 Pi n mal n durch e hoch n
+Tip 280: Das ist die Stirling-Formel
+Tip 281: Wurzel 2 Pi n mal n durch e hoch n
+Tip 282: Ist in etwa n Fakultät
+Tip 283: Wurzel 2 Pi n mal n durch e hoch n
+Tip 284: Das ist die Stirling-Formel
+Tip 285: Wurzel 2 Pi n mal n durch e hoch n
+blåhaj — 09/05/2023 5:55 AM
+tip 286: big juicy balls
+Regian — 09/05/2023 5:55 AM
+Tip 287: Wurzel 2 Pi n mal n durch e hoch n
+Tip 288: Das ist die Stirling-Formel
+Tip 289: Wurzel 2 Pi n mal n durch e hoch n
+Tip 290: Ist in etwa n Fakultät
+Tip 291: Wusstest du, dass n Fakultät
+Tip 292: Durch x hoch n mal e hoch minus x entsteht
+Tip 293: Wenn man das von 0 bis unendlich integriert
+Tip 294: Das induktiv zu zeigen ist nicht wirklich kompliziert
+Tip 295: Somit sind die Fakultäten bildlich gesehen
+Tip 296: Die Flächen, die unter diesen Graphen entstehen
+Tip 297: Und die wachsen hier natürlich immer weiter
+Tip 298: Denn sie werden immer höher und auch noch immer breiter
+Tip 299: Und macht man jetzt ein bisschen Kurvendiskussion
+Tip 300: Dann findet man das Maximum von dieser Funktion
+Tip 301: Bei x gleich n und damit siehst du jetzt
+Tip 302: Wie schnell die Funktion in die Höhe wächst
+Tip 303: Denn der größte Funktionswert ist immer n durch e hoch n
+Tip 304: Das könnten wir auch vertikalen Wachstums-Term nennen
+Tip 305: Wir ziehen den jetzt erstmal aus dem Integral heraus
+Tip 306: Und gleichen das dann dafür durch eine Division aus
+Tip 307: Wir haben uns're Integranden also jetzt
+Tip 308: So gebaut, dass es nicht mehr nach oben wächst
+Tip 309: Doch das Maximum ist immer noch an der Stelle n
+Tip 310: Und dadurch driftet das nach rechts – kann man ja gut erkennen
+Tip 311: Doch schiebt man das jeweils um n nach links, dann
+Tip 312: Bleibt das Integral gleich, aber jetzt sieht man
+Tip 313: Der Hochpunkt ist genau bei null eins fixiert
+Tip 314: Und mit wachsendem n wird das breitgeschmiert
+Tip 315: Such ich jetzt die Wendepunkte, dann erkenn
+Tip 316: Ich: Die liegen bei plus-minus Wurzel n
+Tip 317: Ich könnte das jetzt um den Faktor Wurzel n stauchen
+Tip 318: Den wir als Ausgleich dafür vor dem Integral brauchen
+Tip 319: Da wir hier insgesamt nur linear substituiert haben
+Tip 320: Bleibt es bei den gleichen Formen – nur mit anderen Koordinaten
+Tip 321: Lass ich n laufen, seh ich im Grenzwert die
+Tip 322: Gaußsche Glockenkurve mit Integral Wurzel 2 Pi
+Tip 323: Wurzel 2 Pi n mal n durch e hoch n
+Tip 324: Das ist die Stirling-Formel
+Tip 325: Wurzel 2 Pi n mal n durch e hoch n
+Tip 326: Ist in etwa n Fakultät
+Tip 327: Wurzel 2 Pi n mal n durch e hoch n
+Tip 328: Das ist die Stirling-Formel
+Tip 329: Wurzel 2 Pi n mal n durch e hoch n
+Tip 330: Ist in etwa n Fakultät
+Nrmot the dev — 09/05/2023 5:56 AM
+Tip 331: Error: Tip 263 is duplicated. This will be considered a continuation of the previous tip 263 
+blåhaj — 09/05/2023 5:56 AM
+tip 332: dick and balls
+Regian — 09/05/2023 5:57 AM
+Tip 333: Den Drift nach rechts wieder nach links korrigiert
+Tip 334: Und dann gesehen, dass Wachstum in der Breite passiert
+Tip 335: Daher die Wendestellen bei plus minus eins fixiert
+Tip 336: Und jetzt sind wir an dem Integral interessiert
+Tip 337: Schauen wir uns den Integranden an, dann
+Tip 338: Fassen wir das zusammen und dann kann man
+Tip 339: Das alles als e hoch eine Funktion begreifen
+Tip 340: Die wir im Folgenden als f n von x bezeichnen
+Tip 341: Schauen wir mal deren Ableitungen an
+Tip 342: Und setzen für die Stelle x null ein, dann sieht man
+Tip 343: Wenn man das jetzt auf den Satz von Taylor loslässt
+Tip 344: Die Funktion ist ja das Taylor-Polynom plus der Rest
+Tip 345: Wo bei uns konkret jetzt eben das hier steht
+Tip 346: Wobei der Rest-Term für große n gegen null geht, denn
+Tip 347: Ist n größer als vier x Quadrat, wird es spannend, denn
+Tip 348: Dann ist der Betrag von Xi höchstens ein Halb Wurzel n
+Tip 349: Also mehr als das wird hier im Nenner nicht subtrahiert
+Tip 350: Und jetzt sieht man, dass es gegen null konvergiert
+Tip 351: Für jedes feste x wissen wir jetzt garantiert
+Tip 352: Wird n groß genug, dann ist f n hier definiert
+Tip 353: Und der Grenzwert ist minus ein Halb x Quadrat
+Tip 354: Und nimmt man e hoch das Ganze, dann sieht man grad
+Tip 355: Der punktweise Grenzwert von uns'rem Integrand
+Tip 356: Ist exakt die Gaußsche Glockenkurve! Interessant
+Tip 357: Doch nur, weil das an jeder Stelle x konvergiert
+Tip 358: Heißt das noch nicht, dass es genauso mit dem Integral passiert
+Tip 359: Dafür nutzen wir jetzt dominierte Konvergenz
+Tip 360: Ich brauch eine Funktion, mit der ich alles begrenz
+Tip 361: Und deren Integral muss dann endlich sein
+Tip 362: Beim Betrachten der Graphen hat es den Schein
+Tip 363: Dass rechts hier der Fall n gleich eins dominiert
+Tip 364: Und vielleicht ist es ja so, dass das gespiegelt funktioniert
+Tip 365: Es ist tatsächlich so, dass diese Ungleichung stimmt
+Tip 366: Das kann man beweisen, indem man diese Hilfsfunktion nimmt
+Tip 367: Und für negative und positive Werte getrennt
+Tip 368: Über die Ableitung die Monotonie erkennt
+Tip 369: Da es erst steigt und dann fällt, haben wir nämlich hier
+Tip 370: Das Maximum bei null und h ist so definiert
+Tip 371: Dass wenn man jetzt umstellt und e hoch das Ganze nimmt
+Tip 372: Dadurch jetzt gezeigt wird, dass es stimmt
+Tip 373: Also: Beim Grenzwert des Quotienten aus n Fakultät
+Tip 374: Und der Stirling-Formel, wenn n gegen unendlich geht
+Tip 375: Benutzen wir hier unser Integral und jetzt
+Tip 376: Kann man einiges hier kürzen. Fetzt
+Tip 377: Jetzt können wir nicht nur den punktweisen Grenzwert sagen
+Tip 378: Nein, wir wissen auch, dass wir eine Majorante haben
+Tip 379: Was uns jetzt dominierte Konvergenz lehrt
+Tip 380: Ist: Auch mit dem Integral gilt hier der Grenzwert
+Tip 381: Das zu integrieren ist 'ne Story für sich
+Tip 382: Aber ganz unbekannt ist diese Funktion hier sicher nicht
+Tip 383: Als Dichte der Normalverteilung ist weit bekannt
+Tip 384: Das Integral ist eins, also haben wir ganz entspannt
+Tip 385: Bewiesen: die beiden sind asymptotisch äquivalent
+Tip 386: Und ich singe die Formel noch einmal, damit sie jeder kennt
+Tip 387: FINALLY posted the entire Stirling Formel text from dorfuchs
+blåhaj — 09/05/2023 5:57 AM
+tip 388: ok regian
+Regian — 09/05/2023 5:57 AM
+Tip 389: @Nrmot the dev Can I write a GregoriusT x DorFuchs questline
+blåhaj — 09/05/2023 5:58 AM
+tip 390: just the tip :trull:
+Nrmot the dev — 09/05/2023 5:59 AM
+Tip 391: Sure fellow gregger :trol:
+blåhaj — 09/05/2023 6:00 AM
+tip 392: project cbt is the most alkaline modpack to ever exist
+Judith the Steampunker — 09/05/2023 6:01 AM
+Tip 393: so Tip 263.1?
+Nrmot the dev — 09/05/2023 6:02 AM
+Tip 394: yes or Tip 263 continuation
+Judith the Steampunker — 09/05/2023 6:02 AM
+Tip 395: i see
+blåhaj — 09/05/2023 6:02 AM
+tip 396: just delete one of the tip 263s
+Judith the Steampunker — 09/05/2023 6:02 AM
+Tip 397: why can't we just keep both 
+Nrmot the dev — 09/05/2023 6:03 AM
+Tip 398: kid named edit your message
+Judith the Steampunker — 09/05/2023 6:04 AM
+Tip 399: :true:
+Tip 400: infinite mokou reaction memes pt. 4
+blåhaj — 09/05/2023 6:04 AM
+tip 401: dont drown in the cum
+Monstro do extintor — 09/05/2023 6:05 AM
+Tip 402: never ask an ultrakill player their opinion on the mind flayer
+Judith the Steampunker — 09/05/2023 6:05 AM
+Tip 403: calamity infernum
+blåhaj — 09/05/2023 6:05 AM
+tip 404: error
+tip 405: can you cum in my gregoriussy
+Fellun — 09/05/2023 6:09 AM
+tip 406: imgregnate regian to make gregorium
+Nrmot the dev — 09/05/2023 6:10 AM
+tip 407: definitely not stolen off reddit 
+Judith the Steampunker — 09/05/2023 6:13 AM
+Top 408: :freddy:
+Tip 409: 🇹🇷
+Nrmot the dev — 09/05/2023 6:16 AM
+Tip 410: GregMeth production coming very soon for Project CBT
+Judith the Steampunker — 09/05/2023 6:16 AM
+Tip 411: waow
+:Marisad: — 09/05/2023 6:16 AM
+Tip 412: what is this image and how do i get rid of it https://cdn.discordapp.com/attachments/1064148191374757940/1148381540074663996/SPOILER_image.png 
+Image
+Regian — 09/05/2023 6:16 AM
+Tip 413: HOMESTUCK
+Judith the Steampunker — 09/05/2023 6:16 AM
+Tip 414: meth
+Tip 415: delete that non-tip message
+Tip 416: awesome
+Monstro do extintor — 09/05/2023 6:17 AM
+Tip 417: Fuck You Regian I was about to write that
+Judith the Steampunker — 09/05/2023 6:18 AM
+Tip 418: :reimuWiggle:
+Tip 419: :cirnoWiggle:
+Tip 420: Does not exist
+:Marisad: — 09/05/2023 6:20 AM
+Tip 421: This channel is no longer a tips channel
+Judith the Steampunker — 09/05/2023 6:20 AM
+Tip 422: yes it is shut up
+:Marisad: — 09/05/2023 6:20 AM
+Tip 423: insanae 
+Wasd YT — 09/05/2023 7:11 AM
+Tip 424: Bad apple ost is actually good
+:Marisad: — 09/05/2023 8:22 AM
+Tip 425: If bad apple is so good, why is there no bad apple 2?
+Roboman01851 — 09/05/2023 9:33 AM
+Tip 426: It's only gay if you tickle the balls a little
+ArturGG — 09/05/2023 9:37 AM
+Tip 427: it was at 190 last time i checked
+Judith the Steampunker — 09/05/2023 10:18 AM
+Tip 428: go and listen to bad apple, now!!!!
+Wasd YT — 09/05/2023 11:20 AM
+Tip 429: After 300 years, it's not a rivalry, it's gay
+Judith the Steampunker — 09/05/2023 12:45 PM
+Tip 430:
+:Marisad: — 09/05/2023 3:22 PM
+Tip 431:
+Image
+Judith the Steampunker — 09/05/2023 3:51 PM
+Tip 432: balls
+Scarlet — 09/05/2023 3:51 PM
+Tip 433: German spotted 
+Judith the Steampunker — 09/05/2023 3:52 PM
+Tip 434: as of 05/09/2023, we are 214 tips ahead of https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT
+GitHub
+Tips and tricks for Project CBT
+Project CBT - The go-to modpack if you want to destroy your sanity, with cringe and bullshit torture - Ministry-of-CBT/Project-CBT
+Tips and tricks for Project CBT
+Tip 435: infinite mokou reaction memes pt. 5
+Scarlet — 09/05/2023 3:55 PM
+Tip 436: crazy? I was crazy once. They locked me in a room, a rubber room, a rubber room with Greg, and Greg makes me crazy. crazy? I was crazy once. They locked me in a room, a rubber room, a rubber room with Greg, and Greg makes me crazy. crazy? I was crazy once. They locked me in a room, a rubber room, a rubber room with Greg, and Greg makes me crazy.
+blåhaj — 09/05/2023 4:25 PM
+tip 437: big balls
+Regian — 09/05/2023 4:25 PM
+Tip 438: should i post BRuchrechnung
+blåhaj — 09/05/2023 4:26 PM
+tip 439: yes but make it greggy
+Mia — 09/05/2023 4:31 PM
+tip 440: Seggs
+:Marisad: — 09/05/2023 4:46 PM
+Tip 441: i will have sex with marisa!!!!
+Wasd YT — 09/05/2023 4:50 PM
+Tip 442: I will also
+Scarlet — 09/05/2023 4:53 PM
+Tip 443: Connection terminated. I'm sorry to interrupt you, Elizabeth, if you still even remember that name, But I'm afraid you've been misinformed. You are not here to receive a gift, nor have you been called here by the individual you assume, although, you have indeed been called. You have all been called here, into a labyrinth of sounds and smells, misdirection and misfortune. A labyrinth with no exit, a maze with no prize. You don't even realize that you are trapped. Your lust for blood has driven you in endless circles, chasing the cries of children in some unseen chamber, always seeming so near, yet somehow out of reach, but you will never find them. None of you will. This is where your story ends. And to you, my brave volunteer, who somehow found this job listing not intended for you, although there was a way out planned for you, I have a feeling that's not what you want. I have a feeling that you are right where you want to be. I am remaining as well. I am nearby. This place will not be remembered, and the memory of everything that started this can finally begin to fade away. As the agony of every tragedy should. And to you monsters trapped in the corridors, be still and give up your spirits. They don't belong to you. For most of you, I believe there is peace and perhaps more waiting for you after the smoke clears. Although, for one of you, the darkest pit of Hell has opened to swallow you whole, so don't keep the devil waiting, old friend. My daughter, if you can hear me, I knew you would return as well. It's in your nature to protect the innocent. I'm sorry that on that day, the day you were shut out and left to die, no one was there to lift you up into their arms the way you lifted others into yours, and then, what became of you. I should have known you wouldn't be content to disappear, not my daughter. I couldn't save you then, so let me save you now. It's time to rest - for you, and for those you have carried in your arms. This ends for all of us.
+Tip 444: If you can't solve the variable "W" you are not ready to greg 
 blåhaj — 09/05/2023 4:58 PM
 tip 445: im here for cock and ball torture not brain and mind torture
 Judith the Steampunker — 09/05/2023 4:59 PM
@@ -845,4 +1194,93 @@ Tip 555: :SurprisedBirb:
 Nrmot the dev — Today at 8:20 PM
 Tip 556: Is this ChatGregPornTorture?
 Scarlet — Today at 8:20 PM
-Tip 557: it's from a website's quantum mechanics library
+Tip 557: it's from a website's quantum mechanics libraryNrmot the dev — 09/04/2023 1:23 PM
+Tip 221: Project CBT wiki where all the current tips stored has been updated. https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT (tips with images may not be included in Project CBT)
+GitHub
+[Tips and tricks for Project CBT](https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT)
+Project CBT - The go-to modpack if you want to destroy your sanity, with cringe and bullshit torture - Ministry-of-CBT/Project-CBT
+Tips and tricks for Project CBT
+Judith the Steampunker — 09/04/2023 1:24 PM
+Tip 222: will tips with ascii and text walls be included?
+Nrmot the dev — 09/04/2023 1:24 PM
+Tip 223: yes.
+Judith the Steampunker — 09/04/2023 1:24 PM
+Tip 224: awesome
+Anthonity — 09/04/2023 2:16 PM
+Tip 225: I'm literally driving, but uhm I'm in Oregon 🗿🗿🗿
+blåhaj — 09/04/2023 4:19 PM
+tip 226: gayballs
+garfie — 09/04/2023 4:30 PM
+tip 227:
+Image
+Judith the Steampunker — 09/04/2023 4:33 PM
+Tip 228: :trollface:
+blåhaj — 09/04/2023 4:33 PM
+tip 229: big oily black men
+Judith the Steampunker — 09/04/2023 4:47 PM
+Tip 230: no more concrete for you
+blåhaj — 09/04/2023 4:57 PM
+tip 231: jokes on you i made my own and it tasted way better. i even creampied it
+Judith the Steampunker — 09/04/2023 4:59 PM
+Tip 232: i will bomb a hospital
+blåhaj — 09/04/2023 5:00 PM
+tip 233: too late, obama beat you to it
+Judith the Steampunker — 09/04/2023 5:00 PM
+Tip 234: i hate obama
+blåhaj — 09/04/2023 5:00 PM
+tip 235: cum
+Judith the Steampunker — 09/04/2023 5:00 PM
+Tip 236: pipe bomb
+blåhaj — 09/04/2023 5:01 PM
+tip 237: cocaína colombiana
+Judith the Steampunker — 09/04/2023 5:01 PM
+Tip 238: infinite mokou reaction memes pt. 2
+blåhaj — 09/04/2023 5:02 PM
+tip 239: big cock and also balls
+Snek — 09/04/2023 5:43 PM
+tip 240: you should get a DN reactor as soon as possible
+blåhaj — 09/04/2023 5:55 PM
+tip 241 explode some boilers to get rid of people you dont like
+oliwier509 — 09/04/2023 6:21 PM
+Tip 242: He who fucks up the tip chain in ⁠tips-and-tricks-projectcbt shall have their balls stolen and marisex privledges revoked
+blåhaj — 09/04/2023 7:05 PM
+tip 243:if you fuck up the tip chain i steal all your concrete and cum
+The Bobcat — 09/04/2023 7:16 PM
+Tip 244: fortnite amogus burger
+blåhaj — 09/04/2023 7:20 PM
+tip 245: go to fortniteburger.com you wont regret it
+oliwier509 — 09/04/2023 7:26 PM
+Tip 246: ALL THE FUCKING SON OF THE MECHANISM, WHO WAS RAISED WITH THE MIDDLE OF THE HEAVEN, THE BRAIN IN THE TERRITORY OF THE REAL TECHNOLOGY, and I don't care that it is oversimplified in many aspects, this does not stop you. dickheads, don't make a complete and order of fucking, for which you will need to do more than 20 hours of rape or below that order. ALL UNCERTAIN MONKEYS, WHO HAVE NOT EVEN READ TWO VERSE VERSE OR CRIMINATED JEI, WORTH THE QUESTION INSUL- 5 SECOND QUESTION, QUESTIONS IN SER. AND ALL THE OTHER DEGENERATES WHO HAVE ONLY LOW LOW IQ TO THIS CONVERSATION WE MUST COME PATIENCE IN THAT. With this message I appeal to you for my hatred. You species are at the very bottom of the GT community... Well, I'm sorry to say that the GT community, even the managers of RLCraft, SevTech, SF4 and other garbage, do not have such. low IQ This is not even my idea, which I have to return every time I inevitably want to make a hole in the wall, using some head. Every single word in this post is about sizes better thought out than your average thought process when shitposting in this chat. You are mentally weak. You are incapable of merely reading information that has been designed FOR and FOR YOU. Not to mention tasks that require real planning (basic planning, math). You are the brain that is stuck in a numb state. I don't dare to judge someone because I don't know something, but I don't want to learn and I suggest that you ask me every 2 minutes, especially when it provides all the topics of names, even NEI or the manual, which does not explain EVERYTHING but explains it exactly. you can see the rest quite easily. From the days of the "first modpack" there was nothing but terrible wikis and English forums, which I had no access to at least because I didn't know English. You don't care about the work of the devs. Who will rush him all the work for? I'm going to say that it's the head of most packs to make GT more accessible and it seems to be a great "first" modpack
+Tip 247: Weren't you supposed to be good at looking like your mother?!
+Wasd YT — 09/04/2023 7:48 PM
+Tip 248: always remember to Greg before leaving your house, or Marisa will come to you and forfeit your existence
+blåhaj — 09/04/2023 8:02 PM
+tip 249:mari
+tip 250:sex
+Scarlet — 09/04/2023 9:10 PM
+Tip 251: What does the CBT stand for? Obviously Cognitive-Behaviour-Touhouerapy.
+
+I myself am talking from experience. All my anxieties and mental illnesses flew away after only once opening project CBT. The carefully balanced mobs and FBI raids always bring warmth to my heart. The outstanding quests with their extraordinarily set up story behind it is the pure perfection of Minecraft modding and can benefit you in every aspect of your life. :TenshiApproved: 
+blåhaj — 09/04/2023 9:45 PM
+tip 252: enjoy your cbt session
+The Bobcat — 09/04/2023 9:56 PM
+Tip 253: the dildo of consequences rarely arrives lubed
+blåhaj — 09/04/2023 9:58 PM
+tip 255: shove a cucumber in your balls for great cbt and cum 
+RedDragon842 — 09/05/2023 2:19 AM
+tip 256: 256 is the same as 4 stacks
+tip 257: yes, these will be added to the modpack via the tips mod
+blåhaj — 09/05/2023 2:33 AM
+tip 258: big oily men cumming and creaming like a dildo but better
+oliwier509 — 09/05/2023 3:15 AM
+Tip 259: This pack will fry your computer if any trace of you having a twitter account is found
+kovreee — 09/05/2023 3:16 AM
+tip 260: read this and consider https://www.catholic.org/prayers/prayer.php?p=682
+Catholic Online
+An Exorcism Prayer - Warning: To be said by a Priest only - Prayers...
+This is a prayer against Satan and his rebellious angels. It was published by the Order of His Holiness Pope Leo XIII. This simple prayer must be said by a priest only. The term 'exorcism'' does NOT always denote a solemn exorcism involving a person possessed by the devil. In general, the ...
+Image
+Judith the Steampunker — 09/05/2023 3:52 AM
+Tip 261: infinite mokou reaction memes pt. 3
+Judith the Steampunker — 09/05/2023 4:21 AM
+Tip 262: life is gregtech
