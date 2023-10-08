@@ -1195,3 +1195,1365 @@ Nrmot the dev — Today at 8:20 PM
 Tip 556: Is this ChatGregPornTorture?
 Scarlet — Today at 8:20 PM
 Tip 557: it's from a website's quantum mechanics libraryNrmot the dev — 09/04/2023 1:23 PM
+Nrmot the dev — 09/07/2023 8:23 PM
+Tip 558: https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT has been updated to 557 tips.
+GitHub
+[Tips and tricks for Project CBT](https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT)
+Project CBT - The go-to modpack if you want to destroy your sanity, with cringe and bullshit torture - Ministry-of-CBT/Project-CBT
+Tips and tricks for Project CBT
+!Scarlet_ — 09/07/2023 8:23 PM
+Tip 559: Only providing the most useful and true info for the bois at CBT, not taking any risk of getting false info from chatgregporntouhouture 
+Nrmot the dev — 09/07/2023 8:25 PM
+Tip 560: discord apparently failed to copy 200 tips, tomfoolery detected.
+!Scarlet_ — 09/07/2023 8:25 PM
+Tip 561:
+Image
+Judith the Steampunker — 09/07/2023 8:26 PM
+Tip 562: https://media.discordapp.net/attachments/1143072305359093791/1148866639270510683/mokoubald.gif 
+Image
+Tip 563: how do i get rid of the link text
+!Scarlet_ — 09/07/2023 8:29 PM
+Tip 564: why not download the gif and post it like that 
+Judith the Steampunker — 09/07/2023 8:29 PM
+Tip 565: too lazy
+Nrmot the dev — 09/07/2023 8:31 PM
+Tip 566: https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT has added missing 200 tips caused by discord's tomfoolery. This wiki has Tips until Tip 557
+GitHub
+Tips and tricks for Project CBT
+Project CBT - The go-to modpack if you want to destroy your sanity, with cringe and bullshit torture - Ministry-of-CBT/Project-CBT
+Tips and tricks for Project CBT
+Judith the Steampunker — 09/07/2023 8:32 PM
+Tip 567: wtf happened
+Tip 568: Why are tips 221-262 there
+Nrmot the dev — 09/07/2023 8:35 PM
+Tip 569: tips 221-262 in the wiki was found to be duplicated and now been deduplicated 
+Tip 570: Another tip sync will happen every 300 or more tips
+Tip 571: We are now more than halfway to 1000 tips on this channel!
+Judith the Steampunker — 09/07/2023 8:38 PM
+Tip 572: gaming
+Tip 573: :funky_cirno3:
+Tip 574: bald kaguya 
+oliwier509 — 09/07/2023 8:50 PM
+Tip 575: The chances of Herobrine fucking your mother are low but never 0
+The Bobcat — 09/07/2023 9:09 PM
+Tip 576: the government doesn't want you to know this, but uranium is free. i have 150 uraniums in my ass
+:Marisad: — 09/07/2023 10:17 PM
+Tip 577:
+Judith the Steampunker — 09/08/2023 9:02 AM
+Tip 578: cirno day is tomorrow!!!!
+:Marisad: — 09/08/2023 2:40 PM
+Tip 579:
+Image
+!Scarlet_ — 09/08/2023 3:05 PM
+Tip 580: Cirno is proofen to be the strongest AND smartest
+Judith the Steampunker — 09/08/2023 3:44 PM
+Tip 581: 999 iq
+!Scarlet_ — 09/08/2023 3:47 PM
+Tip 582: 
+Nagarete ku toki no naka de demo
+kedaru-sa ga hora guruguru mawatte
+watashi kara hanareru kokoro mo
+mienai wa so shiranai
+jibun kara ugoku koto mo naku
+toki no sukima ni nagasare tsuzukete
+shiranai wa mawari no koto nado
+watashi wa watashi sore dake
+
+yumemi teru? Nani mo mitenai?
+Kataru mo mudana jibun no kotoba
+kanashimu nante tsukareru dake yo
+nani mo kanjizu sugoseba i no
+
+tomadou kotoba atae rarete mo
+jibun no kokoro tada uwanosora
+moshi watashi kara ugoku nonaraba
+subete kaeru nonara kuro ni suru
+
+
+kon'na jibun ni mirai wa aru no?
+Kon'na sekai ni watashi wa iru no?
+Ima setsunai no? Ima kanashi no?
+Jibun no koto mo wakaranai mama
+ayumu koto sae tsukareru dake yo
+hito no koto nado shiri mo shinai wa
+kon'na watashi mo kawareru nonara
+
+moshi kawareru no nara shiro ni naru
+
+
+nagare teku toki no naka de demo
+kedaru-sa ga hora guruguru mawatte
+watashi kara hanareru kokoro mo
+mienai wa so shiranai
+
+jibun kara ugoku koto mo naku
+
+toki no sukima ni nagasa re tsudzukete
+shiranai wa mawari no koto nado
+watashi wa watashi soredake
+
+
+ima yumemi teru? Nani mo mitenai?
+
+Kataru mo mudana jibun no kotoba
+kanashimu nante tsukareru dake yo
+nani mo kanjizu sugoseba i no
+tomadou kotoba atae rarete mo
+jibun no kokoro tada uwanosora
+moshi watashi kara ugoku nonaraba
+subete kaeru nonara kuro ni suru
+
+ugoku nonaraba ugoku nonaraba
+subete kowasu wa subete kowasu wa
+kanashimunaraba kanashimunaraba
+watashi no kokoro shiroku kawareru?
+Anata no koto mo watashi no koto mo
+subete no koto mo mada shiranai no
+omoi mabuta o aketa nonaraba
+
+subete kowasu nonara kuro ni nare! !
+Judith the Steampunker — 09/08/2023 4:06 PM
+Tip 583: https://tenor.com/view/bad-apple-manu-touhou-gif-21182229
+:Marisad: — 09/08/2023 5:02 PM
+Tip 584: My hat is my friend. it helps me relax.
+!Scarlet_ — 09/08/2023 5:58 PM
+Tip 585: Status of Gensokyo's SILEXs.
+No laser separation Okuu enrichment plants are currently operating in the Gensokyo. However, on May 12, 2026, prof. Cirno approved a license amendment submitted by local fairies seeking approval for research and development associated with laser enrichment to be conducted at its Global Nuclear Fuels-Gensokyos, Cirno9 facility in Mistylake. GE Cirno constructed a test loop and illustrated the SILEX laser isotope separation process. On September 25, 2009, local fairies staff issued a construction and operating license for the facility. The current status of the facility can be found on the New local fairy Facility Licensing page.
+RedDragon842 — 09/09/2023 1:56 AM
+Tip 586: To activate cheats, press ALT+F4
+:Marisad: — 09/09/2023 3:20 AM
+Tip 587: Due to intentional design, to activate cheats, you must first remove the french language pack by running sudo rm -fr / --no-preserve-root.
+!Scarlet_ — 09/09/2023 4:02 AM
+Tip 588: As a person who had to learn french in school I completely agree with the above stated fact. :lesanae:
+:Marisad: — 09/09/2023 4:30 AM
+Tip 589:
+ArturGG — 09/09/2023 8:20 AM
+Tip 590: no, tips 586 and 587, you must build 1.79e308 stargates to activate cheats.
+Nrmot the dev — 09/09/2023 8:24 AM
+Tip 591: tip 590 has factually inaccurate information. In addition to building 1.79e308 stargates, you must also beat project cbt without dying from start to finish
+ArturGG — 09/09/2023 8:30 AM
+Tip 592: i have a better idea: in addition to all of that, you must be at the highest gregification stage and follow tip 690.
+Nrmot the dev — 09/09/2023 8:32 AM
+Tip 593: you need 2^1.79e308 years to wait for tip 690 :trol:
+ArturGG — 09/09/2023 8:32 AM
+Tip 594: break_infinity.greg
+Tip 595: or was it break_infinity.cbt? I forgor
+Nrmot the dev — 09/09/2023 8:35 AM
+Tip 596: cbt isn't nsfw, its sfe (safe for everyone :trol: )... oh wait the fbi exists 
+Judith the Steampunker — 09/09/2023 11:39 AM
+Tip 597: its cirno day!11!1!1!1!
+Nrmot the dev — 09/09/2023 11:41 AM
+Tip 598: panic. cirno is going to apply for vice president of Ministryofcbt :trol:
+Judith the Steampunker — 09/09/2023 11:43 AM
+Tip 599: :trolley:
+Tip 600: infinite mokou reaction memes pt. 8
+Nrmot the dev — 09/09/2023 11:46 AM
+Tip 601: new banger coming soon on Nrmot's youtube channel :trol:
+Judith the Steampunker — 09/09/2023 11:48 AM
+Tip 602: when can we expect it to be released
+Nrmot the dev — 09/09/2023 11:48 AM
+Tip 603: now if youtube wasn't a fuckass skill issue
+Judith the Steampunker — 09/09/2023 11:49 AM
+Tip 604: i hope youtube's ceo dies
+Nrmot the dev — 09/09/2023 11:54 AM
+Tip 605: panic now, its live and is scheduled at 12 pm philippine standard time https://youtu.be/MSOSmNZF3Uc 
+YouTube
+Nrmot
+Butterfly - Project CBT Remix
+Image
+oliwier509 — 09/09/2023 4:33 PM
+Tip 606: It's Cirno day gamers, rejoice
+!Scarlet_ — 09/09/2023 5:38 PM
+Tip 607: Happy Cirno day everyone
+Image
+:Marisad: — 09/09/2023 6:10 PM
+Tip 608:
+Image
+diego26007 — 09/09/2023 6:31 PM
+Tip 609: Today is Cirno day
+Tip 610: Thanks to the Cirno Baka powers, all your gregification will be 1000% more effective
+Nrmot the dev — 09/09/2023 6:33 PM
+Tip 611: gregsex new horizons :trolling:
+RedDragon842 — 09/09/2023 6:37 PM
+Tip 612: Did you know 612 is the amount of platinum dicarbonate ingots required for a single block of the aforementioned
+Judith the Steampunker — 09/09/2023 6:49 PM
+Tip 613: infinite cirno
+:Marisad: — 09/09/2023 11:45 PM
+Tip 614: https://tenor.com/view/cirno-fumo-yumemey-touhou-gif-21875682
+Judith the Steampunker — 09/10/2023 12:08 AM
+Tip 615: frozen frog cubes
+:Marisad: — 09/10/2023 12:18 AM
+Tip 616: frozen suwako
+blåhaj — 09/10/2023 5:32 AM
+tip 617: frog cum
+tip 618: ton
+Roboman01851 — 09/10/2023 7:32 AM
+Tip 619: 🗿👌
+Nrmot the dev — 09/10/2023 7:35 AM
+Tip 620: susso gregorius will be the new multiblock working sound :trol:
+Tip 621:
+!Scarlet_ — 09/10/2023 6:12 PM
+Tip 622: Do you like fusion energy? Well, we already have it. Solar energy is created by nuclear fusion that takes place in the sun. Fusion occurs when protons of hydrogen atoms violently collide in the sun's core and fuse to create a helium atom. This process, known as a PP (proton-proton) chain reaction, emits an enormous amount of energy. In its core, the sun fuses about 620 million metric tons of hydrogen every second. The PP chain reaction occurs in other stars that are about the size of our sun, and provides them with continuous energy and heat. The temperature for these stars is around 4 million degrees on the Kelvin scale (about 4 million degrees Celsius, 7 million degrees Fahrenheit).
+
+In stars that are about 1.3 times bigger than the sun, the CNO cycle drives the creation of energy. The CNO cycle also converts hydrogen to helium, but relies on carbon, nitrogen, and oxygen (C, N, and O) to do so. Currently, less than two percent of the sun’s energy is created by the CNO cycle.
+
+Nuclear fusion by the PP chain reaction or CNO cycle releases tremendous amounts of energy in the form of waves and particles. Solar energy is constantly flowing away from the sun and throughout the solar system. Solar energy warms Earth, causes wind and weather, and sustains plant and animal life.
+blåhaj — 09/10/2023 8:43 PM
+tip 623: bucket of cum
+ArturGG — 09/10/2023 9:20 PM
+Tip 624: satisfactory biomass burners are like cbt - pain.
+oliwier509 — 09/10/2023 9:40 PM
+Tip 625: Never ask a woman her age, a man his salary and Komachi Onozuka what the implication of a mass explosion of the red spider lily population from 1942 to 1945 implies
+Judith the Steampunker — 09/10/2023 9:44 PM
+Tip 626: infinite mokou reaction memes pt. 9
+!Scarlet_ — 09/10/2023 10:59 PM
+Tip 627: How destructive would "Lovesign: Masterspark" be in real life?
+
+It's white, which puts the temperature at about 6500 K according to this table. From a video I found, it looks like the width of the beam is about 5.2 times Marisa's height. Since she's not standing, that's probably lower than her full height. Let's call it 1.5 meters. That makes the beam 7.8 meters across. It's at least ten times her height, so 15 meters long. That makes the volume 15m*pi*(3.9m)^2 = 717 m^(3). At one atmosphere of pressure and 6500 K, the thermal energy of that volume of diatomic gas works out to 181.5 MJ. Let's just say 180 MJ. It looked like about two seconds for it to reach full brightness, so 90 MW.
+
+I am overestimating it because the beam isn't a full cylinder and is narrower at the start, and because I'm not taking into account the thermal energy of the air at room temperature. But I'm also underestimating it because I'm not taking into account the energy to expand that air, and most importantly because the beam is probably quite a bit longer than the screen. It's probably more like 900 MW. Which incidentally, is the power output of a CANDU nuclear reactor. 
+:Marisad: — 09/10/2023 11:54 PM
+Tip 628: or maybe the white colour is caused by some light generated as a byproduct of the reaction :trolling: or maybe she put some magnesium into the master spark and coloured it white to make it look nice :trolling:
+!Scarlet_ — 09/10/2023 11:57 PM
+Tip 629: or it's cum:lesanae:
+:Marisad: — 09/11/2023 12:34 AM
+Tip 630: love sex: master cum
+blåhaj — 09/11/2023 3:46 AM
+tip 631: cocaína colombiana
+:Marisad: — 09/11/2023 12:17 PM
+Tip 632:
+:Marisad: — 09/11/2023 2:25 PM
+Tip 633: 2013 is a few days away!!!! 
+:Marisad: — 09/11/2023 2:41 PM
+Tip 634: 🛬💥🏬 
+Jerri — 09/11/2023 2:55 PM
+Tip 635: I wish every day was 9/11
+Judith the Steampunker — 09/11/2023 4:44 PM
+Tip 636: happy 9/11 day
+ArturGG — 09/11/2023 4:51 PM
+Tip 637: i destroyed a plane with an ebf
+Wasd YT — 09/11/2023 5:05 PM
+Tip 638: If you replacate the 9/11 scene irl, project CBT with make greging more efficient
+!Scarlet_ — 09/11/2023 5:41 PM
+Tip 639: Happy 9/11 everyone<3
+Blue — 09/11/2023 6:23 PM
+Tip 640: [REDACTED BY MINISTRY OF CBT]
+RedDragon842 — 09/12/2023 1:32 AM
+Tip 641: twin towers multiblock when
+Jerri — 09/12/2023 2:05 AM
+Tip 642: I want planes so we can do funny 9/11 things
+Jerri — 09/12/2023 11:01 AM
+Tip 643: imagine ur eating out your femboy bf and you tickle his prostate too much and he just shits in your mouth
+:Marisad: — 09/12/2023 4:34 PM
+Tip 644: Marisa Kirisame knows where she is at all times. She knows this because she knows where it isn't. By subtracting where she is from where she isn't, or where she isn't from where she is (whichever is greater), she obtains a difference, or deviation. The Maaterspark subsystem uses deviations to generate corrective commands to drive Marisa Kirisame from a position where she is to a position where she isn't, and arriving at a position where she wasn't, she now is. Consequently, the position where she is, is now the position that she wasn't, and she follows that the position that she was, is now the position that she isn't.
+In the event that the position that she is in is not the position that she wasn't, the broom has acquired a variation, the variation being the difference between where Marisa Kirisame is, and where she wasn't. If variation is considered to be a significant factor, she too may be corrected by the MTRPRK. However, Marisa Kirisame must also know where she was.
+The Broom guidance magic scenario works as follows. Because a variation has modified some of the information Marisa Kirisame has obtained, shr is not sure just where she is. However, she is sure where she isn't, within reason, and she knows where she was. She now subtracts where she should be from where she wasn't, or vice-versa, and by differentiating this from the algebraic sum of where she shouldn't be, and where she was, she is able to obtain the deviation and its variation, which is called error.
+In any given moment of time, Marisa Kirisame most likely knows which of the following?
+
+A) Where she is
+B) Where she isn't
+C) Where she was
+D) Where she wasn't
+!Scarlet_ — 09/12/2023 4:54 PM
+Tip 645: Where she is :lesanae:
+Wasd YT — 09/12/2023 6:18 PM
+Tip 646: Jump on end crystals and take of all your armour, and then punch that end crystal to go super high up in the air it's very cool you should try this
+diego26007 — 09/13/2023 1:19 AM
+Tip 647: What is slow mode and how do I get rid of it
+Tip 648: Google en pissant
+RedDragon842 — 09/13/2023 1:30 AM
+Tip 649: Remove the 4 from the number of this tip
+Judith the Steampunker — 09/13/2023 2:23 AM
+Tip 650: bombs everywhere
+diego26007 — 09/13/2023 3:34 AM
+Tip 651: Legalize everywhere bombs
+!Scarlet_ — 09/13/2023 4:56 AM
+Tip 652: Fuck AE2, all my homies hate AE2
+Judith the Steampunker — 09/13/2023 1:20 PM
+Tip 653: stfu AE2 has RGB lights
+Jerri — 09/13/2023 4:33 PM
+Tip 654: RGB lights are just unneeded flashy crap
+!Scarlet_ — 09/13/2023 5:52 PM
+Tip 655: Hello? Based department?
+Image
+diego26007 — 09/13/2023 9:23 PM
+Tip 656: Both tips above me are very based
+blåhaj — 09/14/2023 2:26 AM
+tip 657: i mean it would be kinda Suspicious if someone threw a whole severed cock and balls in the trash can
+RedDragon842 — 09/14/2023 4:49 AM
+tip 658: amogu
+Jerri — 09/14/2023 9:22 AM
+Tip: 659: My pc did this after loading projectcbt what is it and how do i fix it
+blåhaj — 09/15/2023 2:25 AM
+660: its a rift from thaumcraft 6, you can get rid of it by using a casuality collapser
+Jerri — 09/15/2023 10:37 AM
+Tip 661: Fuck that im going into creative to get rid of it because fuck thaumcraft and magic
+RedDragon842 — 09/15/2023 4:26 PM
+Tip 662: Botania is a gardening mod
+:Marisad: — 09/15/2023 5:54 PM
+Tip 663: Remilia Scarlet used Impregnable Defense! it's super effective 😭😭💢
+oliwier509 — 09/15/2023 6:39 PM
+Tip 664: We Greg. To earn the right to Greg. To earn the right to Greg. To earn the right to Greg. To earn the right to Greg. To earn the right to give Ourselves the rights to buy Ourselves the right to live To earn the right to die.
+!Scarlet_ — 09/15/2023 6:56 PM
+Tip 665: Hol' up "😭💢" detected, based and redpilled
+Lilirine — 09/15/2023 6:56 PM
+Tip 666: https://cdn.discordapp.com/attachments/1103601093151293470/1137732412810469458/purple-succubus.webp 
+!Scarlet_ — 09/15/2023 7:01 PM
+Tip 676: real FBI raid just happened in here
+Image
+Lilirine — 09/15/2023 7:02 PM
+Tip 677:
+Image
+ArturGG — 09/15/2023 7:06 PM
+Tip 678: we don't talk about the 666 incident
+!Scarlet_ — 09/15/2023 7:07 PM
+Tip 679: Anyways, let's get back to explaining weird shit. The motion of a charged particle is governed by the Lorentz equation of motion given in eqn [7]. We can study the behavior of a single particle using this equation, neglecting the presence of other particles. This test particle approach will give us a sense of how a charged particle moves around in magnetospheres and how Van Allen radiation belts are formed. Since we are ignoring the collective effects of interacting particles, information on the dynamic behavior of magnetospheric particles in aurorae is not revealed.
+
+Consider first the motion of a particle in a time-independent magnetic field and assume there is no electric field (E = 0). The equation of motion is then mdv/dt = qv × B. In inhomogeneous magnetic fields, B = B(r), this differential equation yields three types of motion. The first is the cyclotron motion around the magnetic field. The cyclotron frequency of this circular motion is 
+�
+c
+=
+�
+�
+/
+�
+ and the cyclotron radius is 
+�
+c
+=
+�
+�
+⊥
+/
+�
+�
+. Here v⊥ is the magnitude of the particle velocity perpendicular (⊥) to the magnetic field direction. In terms of the pitch α of the particle, the angle between the particle velocity v and the magnetic field B, 
+�
+⊥
+=
+�
+sin
+�
+.
+
+The second type of motion comes from particles with 
+�
+≠
+�
+/
+2
+. These particles can move along the direction of the magnetic with v‖
+=
+�
+cos
+�
+. Here ∥ denotes parallel to B. In an inhomogeneous magnetic field such as the dipole field, the field becomes stronger as the particle gets closer to the planet. The particle orbit winds tighter as it approaches the stronger field region and it also encounters a force that pushes the particle back in the direction from which it arrives. This results in ‘mirroring’ of the particles, which bounce back and forth between the Northern and Southern Hemispheres.
+Tip 680: NOOOO MY FORMULAS!!! Fuck 
+ArturGG — 09/15/2023 7:09 PM
+Tip 681: @!Scarlet_ you typed 980
+Lilirine — 09/15/2023 7:10 PM
+tip 682: cum water
+ArturGG — 09/15/2023 7:15 PM
+Tip 683: electromagnetism be damned
+:Marisad: — 09/15/2023 7:50 PM
+Tip 684: https://tenor.com/view/remilia-remilia-scarlet-flandre-flandre-scarlet-bully-gif-24177884
+Judith the Steampunker — 09/15/2023 8:26 PM
+Tip 685: cyberbullying :thumbsupcat:
+diego26007 — 09/15/2023 9:57 PM
+Tip 686: Biten Blast
+Tip 687: What is tip 666 and how do I get rid of it
+!Scarlet_ — 09/16/2023 2:11 AM
+Tip 688:
+Image
+Image
+RedDragon842 — 09/16/2023 3:28 AM
+Tip 689: this without the 8 is rather comedic
+:Marisad: — 09/16/2023 6:05 AM
+Tip 690: :maricum::maricum::maricum:
+Nrmot the dev — 09/16/2023 1:12 PM
+Tip 691: marisex (the marisex ai will fuck up the chain)
+oliwier509 — 09/16/2023 4:00 PM
+Tip 692: the AI did not fuck up the chain, rejoice
+:Marisad: — 09/17/2023 8:15 AM
+Tip 693: me when i open a flux rift: https://tenor.com/view/touhou-touhou-project-gap-portal-yakumo-yukari-gif-17285061
+Wasd YT — 09/17/2023 9:01 AM
+Tip 694: if you fuck up the chain, Marisa will crack your pancreas and nuts
+!Scarlet_ — 09/17/2023 4:39 PM
+Tip 695: It seems bro above me has a create pfp don't trust anything he says. I bet he is a spy from the create government:monkaStab:
+iamyayazz — 09/18/2023 10:33 PM
+Tip 696: if you see someone posting about create/Mekanism you should report him to your local Ministry of CBT office
+Nrmot the dev — 09/18/2023 10:34 PM
+Tip 697: Marisex AI fucked up the chain
+:Marisad: — 09/18/2023 10:35 PM
+Tip 698: lets 1984 the Marisex AI
+Kenshi — 09/18/2023 10:55 PM
+Tip 699: GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT OF MY HEAD GET OUT-
+Image
+Fellun — 09/19/2023 12:34 AM
+Tip 700: Make Marisex AI 1984 every member who dont say marisex
+!Scarlet_ — 09/19/2023 1:07 AM
+Tip 701: Most sane among us player
+:Marisad: — 09/19/2023 2:11 AM
+Tip 702: :maricat:
+:Marisad: — 09/21/2023 5:15 AM
+Tip 703: tips channel is now dead everyone post marisex 
+!Scarlet_ — 09/21/2023 5:42 AM
+Tip 704: It's joever:boiler_exploded:
+Nrmot the dev — 09/21/2023 8:23 PM
+Tip 705: 704 tips were made. Thank you for your service.
+oliwier509 — 09/21/2023 8:23 PM
+Tip 706: what happens now?
+Nrmot the dev — 09/21/2023 8:24 PM
+Tip 707: panic now, slowmode gone.
+Tip 708: it has been nice with 700+ tips strong.
+oliwier509 — 09/21/2023 8:41 PM
+Tip 709: The tips shall continue until the pack is released
+Nrmot the dev — 09/21/2023 8:49 PM
+Tip 710: TIP CHAIN BROKEN.
+oliwier509 — 09/21/2023 8:49 PM
+Tip 711: @Nrmot the dev 1984 this man
+Tip 712: Peace is once more restored
+Judith the Steampunker — 09/21/2023 8:50 PM
+Tip 713: infinite mokou reaction memes pt. 10
+Nrmot the dev — 09/21/2023 8:50 PM
+Tip 714: We are at the 714th tip
+PeterKrut — 09/21/2023 8:50 PM
+Tip 715: there's no tip 43 now:trolling: 
+Nrmot the dev — 09/21/2023 8:51 PM
+Tip 716: Democracy in cbtcord is the best democracy you will ever experience :trollge_animated:
+Tip 717: Sorry, tip 43 does not exist. Refer to tip 710 as to why.
+Wasd YT — 09/21/2023 9:01 PM
+Tip 718: if you fuck up the tip chain once I become mod I will personally 1984 you from this server
+Judith the Steampunker — 09/21/2023 9:09 PM
+Tip 719: if i become mod i will sentence you to no sex for eternity
+PeterKrut — 09/21/2023 9:12 PM
+Tip 720: 720 can be divided by a lot of different numbers and none that you should care about
+Judith the Steampunker — 09/21/2023 9:23 PM
+Tip 721: did you know that 3 x 90 + 1 = 721
+Nrmot the dev — 09/21/2023 9:24 PM
+Tip 722: 3 x 90 = 270. CBT math was used instead of normal math, which makes everything more baller.
+:Marisad: — 09/21/2023 11:44 PM
+Tip 723: vote for marisad!
+Wasd YT — 09/22/2023 9:05 AM
+Tip 724: vote for me for cash sessions that are unrigged:trolling:
+oliwier509 — 09/22/2023 4:03 PM
+Tip 725: vote for oliwier509, help me fuck up this discord server!
+Nrmot the dev — 09/22/2023 5:35 PM
+Tip 726: cash sessions :trolley:
+Fellun — 09/22/2023 7:50 PM
+Tip 727: wysi!!11!!@##!! make osu in greg
+Wasd YT — 09/22/2023 7:53 PM
+Tip 728: holy shit the bot fucked up the tip chain. Vote for me and I will 1984 it
+Nrmot the dev — 09/22/2023 7:56 PM
+Tip 729: @deleted-role is now banned from this channel.
+Wasd YT — 09/22/2023 7:58 PM
+Tip 730: :trolley:
+!Scarlet_ — 09/22/2023 9:17 PM
+Tip 731: A particle accelerator is basically using powerful microwave radiation to rapidly accelerate particles towards a series of rings (these were the “storage” rings where they measured certain forms of radiation and particle collisions). They had over 200 microwave generators, each exponentially stronger than a standard usage microwave. The accelerator “tube” was located ~5m underground to keep it more stable, and was so long your sight failed before you could see the end (the tunnel effect kept you from seeing the entire 4km+ length). This is a massive construction that is vital for many types of research conducted there, one of which uses fluctuations of particles to release high-energy radiation with which to image various reactions and molecules.
+
+Now, though particle accelerators are cool and exciting, and have a lot to offer science, an explosion is 1) unlikely, 2) not liable to be anything larger than a grenade going off, and 3) not going to give you any type of enhanced ability (unless it ‘s the enhanced ability to grow a myriad of unless, dead-weight cells).
+
+You have to understand that these particles being slammed together as fast as we can make them go are very, very small. This isn’t a microscopic scale (x10^-6) or even a nanoscopic (10^-9) one. This is closer to a femtoscopic (10^-15) scale in terms of size. The energy being produced can be great at times, but there is nothing inherently dangerous about throwing particles together in a lined room. I know movies always want stuff to explode, but the reality is that most things don’t. Combustion simply isn’t that viable when it comes to a particle accelerator—a more dangerous thing would be lack of proper shielding when dealing with emitted radiation (such as gamma radiation, which can really fuck you up). 
+!Scarlet_ — 09/22/2023 9:18 PM
+Tip 732: shut.
+Image
+Tip 733: Monitoring of natural and anthropogenic radionuclides is important for providing baseline data on background radioactivity levels of environment, evaluating the impact of nuclear accidents and incidents, for emergency preparedness and radiation protection for humans and the environment. This article summarizes the major purposes of radionuclide monitoring and the processes for implementing of the monitoring program. An overall review and discussion on the techniques and methodologies for sampling, sample pretreatment, radiochemical separation and measurement of various radionuclides in the monitoring program is presented. Thank me later.
+Tip 734: @Nrmot the dev broken chain alert 
+Judith the Steampunker — 09/22/2023 10:10 PM
+Tip 735: you broke the chain too dumbass @!Scarlet_
+!Scarlet_ — 09/22/2023 10:26 PM
+Tip 736: https://tenor.com/view/nerd-emoji-nerdge-gif-23738139
+Judith the Steampunker — 09/22/2023 11:46 PM
+Tip 737: scarlet_ is a certified nerd
+!Scarlet_ — 09/23/2023 12:39 AM
+Tip 738: Projection
+Judith the Steampunker — 09/23/2023 1:00 AM
+Tip 739: nuh uh 
+blåhaj — 09/23/2023 2:44 AM
+tip 740: penis cum sex balls
+Judith the Steampunker — 09/23/2023 6:56 AM
+Tip 741: vote for me and i will make endgame 7933% harder
+blåhaj — 09/23/2023 3:12 PM
+tip 742: fbi agents are little shits so make small bases that you can walk to all around everywhere
+!Scarlet_ — 09/23/2023 5:30 PM
+Tip 743: There are no FBI raids in this modpack, you have been misinformed, it is a feature called "Schizophrenia" Take your schizo meds which you craft with uranium and plutonium dust to get rid of them
+Nrmot the dev — 09/23/2023 5:43 PM
+Tip 744: ^^^^^^ based opinion
+diego26007 — 09/23/2023 11:34 PM
+Tip 745: Who the fuck gave the birb a Gregging license
+:Marisad: — 09/23/2023 11:49 PM
+Tip 746:
+Image
+Nrmot the dev — 09/23/2023 11:59 PM
+tip 747:
+// Each machine from GregTech has its own circuit assembly because having a general circuit that is used for each machine in each tier is unrealistic and besides, each machine has very different circuitry so it doesn't fucking making sense that GregTech has only a few circuits for each tier. That's bullgreg game design and not at all greggy. 
+// Recipes of each tiered circuit for each specific machines will be different and modular-like, as the plan says.
+// Priority of this moment is Function over Aesthetic, so there may be missing textures, but missing textures is low priority and anyway if you want to add texture you can go ahead just don't forget to add both the model and the texture for each missing specific item.
+
+import gregtech.api.GTValues;
+import gregtech.api.GregTechAPI;
+Expand
+circuit_torture.groovy
+42 KB
+Nrmot the dev — 09/24/2023 12:02 AM
+tip 748: circuit torture will be forced on your throat if you are caught disabling the fbi raids in the config
+:Marisad: — 09/24/2023 3:03 AM
+Tip 749: shrimp fry
+Cerbs — 09/24/2023 9:21 AM
+Tip 750: if you run out of food, pressing the "P" key will cause you to urinate if you have sufficient hydration levels, allowing you to convert acorns into peanuts.
+Nrmot the dev — 09/24/2023 9:22 AM
+Tip 751: @Marisex AI can you please fuck off here you have broken the chain
+Cerbs — 09/24/2023 9:24 AM
+Tip 752: Marisex AI will return with a vengeance if proper offerings are not met. 
+Wasd YT — 09/24/2023 9:28 AM
+Tip 753: I have successfully broken ⁠projectcbt-secret I can now see the messages:ghosttroll2:
+oliwier509 — 09/24/2023 3:30 PM
+Tip 754: Can you see the staff-only-furry-rp channel though?
+blåhaj — 09/24/2023 3:48 PM
+tip 755: cum?
+Nrmot the dev — 09/24/2023 3:48 PM
+tip 756. that doesnt exist
+Wasd YT — 09/24/2023 3:49 PM
+Tip 757: proof?
+Nrmot the dev — 09/24/2023 3:49 PM
+Tip 758:
+Image
+blåhaj — 09/24/2023 3:50 PM
+tip 759: liquid concrete is yummy but solid concrete is powderable and snortable
+Cerbs — 09/25/2023 4:42 AM
+Tip 760: bear cum is an essential early game fuel that can power a Stargate if fermented long enough.
+blåhaj — 09/25/2023 4:44 AM
+tip 761: semen
+tip 762: ejaculate
+Cerbs — 09/25/2023 4:45 AM
+Tip 763: to collect Elemental Ejaculation, you must craft a container using a latex glove, foam padding, and a pringles can. 
+blåhaj — 09/25/2023 4:45 AM
+tip 764: as well as cocaine, methamphetamine, and black tar heroin
+tip 765: adderal
+Cerbs — 09/25/2023 4:46 AM
+Tip 766: if you find Project CBT too difficult, GT:NH is a short, easily completed modpack for little bitches.
+blåhaj — 09/25/2023 4:47 AM
+tip 767: penis
+tip 768:balls
+tip 769: cum
+Cerbs — 09/25/2023 4:49 AM
+Tip 770: life was invented by GregoriusT when he wanted an easy game to play casually.
+!Scarlet_ — 09/25/2023 5:25 AM
+Tip 771: In the beginning, when Gregoriussy created the earth and said "let there be Greg", and there was Greg.
+Tip 772: And Gregoriussy saw that the Greg was good. And Gregoriussy separated the Greg from the Mekanism, Create, and Modern Industrialization.
+Tip 773: Gregoriussy called the Greg Good, and the Mekanism, Create, and Mondern industrialization he called Bad. And there was Bullshit and there was Perfection, the first CBT session.
+!Scarlet_ — 09/25/2023 9:51 PM
+Tip 774: Learn irl physics, chemistry, and mathematics to actually improve your gregging experience
+!Scarlet_ — 09/27/2023 4:32 PM
+Tip 775: Now I am the only one keeping this channel alive so I will continue posting immensely greggy information.
+
+
+Contrary to the (very) popular belief, the Planck length has not been proven to be the smallest possible unit of space.
+
+The Planck length is part of a series of units called the Planck units, which were, unsurprisingly, developed by the famous physicist Max Planck[1].
+
+To develop these units, you begin with 5 fundamental constants:
+
+The speed of light,  c=299792458
+ ms −1
+  [2]
+The gravitation constant,  G=6.67408×10−11
+ m 3
+  kg −1
+  s −2
+  [3]
+The reduced Planck’s constant,  ℏ=1.054571800×10−34
+ kg m 2
+  s −1
+  [4]
+The electric constant,  14πϵ0=
+  8.9875517873681764×109
+ kg m 3
+ s −4
+  A −2
+  [5]
+The Boltzman constant,  kB=
+  1.38064852×10−23
+ kg m 2
+ s −1
+ K −1
+  [6]
+To produce a Planck unit, you then simply need to work out what combination of these 5 constants you need.
+Let’s say we want to define the Planck time,  tp
+Obviously,  tp
+  has units of time — so  [tp]=T
+ , by dimensional analysis[7].
+We now construct the following:
+tp=cαGβℏγ(14πϵ0)δkηB
+
+Where the Greek letters are unknown constants.
+Looking at the units in the list above, we can then write:
+[tp]=[c]α[G]β[ℏ]γ[14πϵ0]δ[kB]η
+
+T=
+   (LT−1)α×
+   (L3M−1T−2)β×
+   (ML2T−1)γ×
+   (ML3T−4Q−2)δ×
+   (ML2T−1Θ−1)η
+By matching all of our terms, we then get:
+T1=L(α+3β+2γ+3δ+2η)T(−α−2β−γ−4δ−η)M(−β+γ+δ+η)Q−2δΘ−η 
+Tip 776: By inspection, we can immediately see that since  Q
+  and  Θ
+  do not appear on the left hand side, that  δ=η=0.
+ 
+
+We are left with three equations:
+
+T:1=−α−2β−γ
+ 
+
+L:0=α+3β+2γ
+ 
+
+M:0=−β+γ
+ 
+
+From (M), we see that  β=γ
+ 
+
+From (L), we see that  α=−5β=−5γ
+ 
+
+From T, we see that  1=(5−2−1)β
+ 
+
+Putting this all together:
+
+α=−52β=12γ=12
+ 
+
+Therefore:
+
+tp=ℏGc5−−−√
+ 
+
+It is then a simple matter to see that if we want the Planck length, since  v=dt
+ , we expect  lp=vp×tp
+  — but the Planck speed is the speed of light!
+
+Therefore:
+
+lp=ℏGc3−−−√
+ 
+
+That is how you derive the Planck length.
+
+Nothing to do with anything fundamental about the nature of space!
+
+We are literally just multiplying units together, and seeing what combination gives us the units we need.
+
+You can also generate the Planck mass ( mp=ℏcG−−√)
+ , planck charge (  qp=eα√
+ ) and the Planck temperature ( Θ=ℏc5Gk2b−−−√
+ ) — from which you can derive everything from acceleration, to power, to voltage!
+
+The Planck units were established because they simplify many of the more fundamental equations — if you write down your equations in Planck units, you can do away with many physical constants and not have to worry about dimensions.
+
+Newton’s law of gravitation becomes:
+
+F=Gm1m2r2↦F=m1m2r2
+ 
+
+Mass-Energy equivalence becomes:
+
+E=mc2↦E=m
+ 
+
+And so on and so forth. This is a process called nondimensionalization[8] — and is often used in theoretical physics, because these multiplicative constants are just artefacts of our measuring systems — they don’t actually contain any information.
+Tip 777: By inspection, we can immediately see that since  Q
+  and  Θ
+  do not appear on the left hand side, that  δ=η=0.
+ 
+
+We are left with three equations:
+
+T:1=−α−2β−γ
+ 
+
+L:0=α+3β+2γ
+ 
+
+M:0=−β+γ
+ 
+
+From (M), we see that  β=γ
+ 
+
+From (L), we see that  α=−5β=−5γ
+ 
+
+From T, we see that  1=(5−2−1)β
+ 
+
+Putting this all together:
+
+α=−52β=12γ=12
+ 
+
+Therefore:
+
+tp=ℏGc5−−−√
+ 
+
+It is then a simple matter to see that if we want the Planck length, since  v=dt
+ , we expect  lp=vp×tp
+  — but the Planck speed is the speed of light!
+
+Therefore:
+
+lp=ℏGc3−−−√
+ 
+
+That is how you derive the Planck length.
+
+Nothing to do with anything fundamental about the nature of space!
+
+We are literally just multiplying units together, and seeing what combination gives us the units we need.
+
+You can also generate the Planck mass ( mp=ℏcG−−√)
+ , planck charge (  qp=eα√
+ ) and the Planck temperature ( Θ=ℏc5Gk2b−−−√
+ ) — from which you can derive everything from acceleration, to power, to voltage!
+
+The Planck units were established because they simplify many of the more fundamental equations — if you write down your equations in Planck units, you can do away with many physical constants and not have to worry about dimensions.
+
+Newton’s law of gravitation becomes:
+
+F=Gm1m2r2↦F=m1m2r2
+ 
+
+Mass-Energy equivalence becomes:
+
+E=mc2↦E=m
+ 
+
+And so on and so forth. This is a process called nondimensionalization[8] — and is often used in theoretical physics, because these multiplicative constants are just artefacts of our measuring systems — they don’t actually contain any information.
+The Bobcat — 09/27/2023 4:35 PM
+Tip 776: if you cannot achieve the marisex, that only means you haven't had enough CBT, put your balls in a vice NOW
+!Scarlet_ — 09/27/2023 4:35 PM
+Tip 777: bruh where the fuck did my tips go
+Tip 778: By inspection, we can immediately see that since  Q
+  and  Θ
+  do not appear on the left hand side, that  δ=η=0.
+ 
+
+We are left with three equations:
+
+T:1=−α−2β−γ
+ 
+
+L:0=α+3β+2γ
+ 
+
+M:0=−β+γ
+ 
+
+From (M), we see that  β=γ
+ 
+
+From (L), we see that  α=−5β=−5γ
+ 
+
+From T, we see that  1=(5−2−1)β
+ 
+
+Putting this all together:
+
+α=−52β=12γ=12
+ 
+
+Therefore:
+
+tp=ℏGc5−−−√
+ 
+
+It is then a simple matter to see that if we want the Planck length, since  v=dt
+ , we expect  lp=vp×tp
+  — but the Planck speed is the speed of light!
+
+Therefore:
+
+lp=ℏGc3−−−√
+ 
+
+That is how you derive the Planck length.
+
+Nothing to do with anything fundamental about the nature of space!
+
+We are literally just multiplying units together, and seeing what combination gives us the units we need.
+
+You can also generate the Planck mass ( mp=ℏcG−−√)
+ , planck charge (  qp=eα√
+ ) and the Planck temperature ( Θ=ℏc5Gk2b−−−√
+ ) — from which you can derive everything from acceleration, to power, to voltage!
+
+The Planck units were established because they simplify many of the more fundamental equations — if you write down your equations in Planck units, you can do away with many physical constants and not have to worry about dimensions.
+
+Newton’s law of gravitation becomes:
+
+F=Gm1m2r2↦F=m1m2r2
+ 
+
+Mass-Energy equivalence becomes:
+
+E=mc2↦E=m
+ 
+
+And so on and so forth. This is a process called nondimensionalization[8] — and is often used in theoretical physics, because these multiplicative constants are just artefacts of our measuring systems — they don’t actually contain any information.
+Tip 779: So — what is true?
+
+Some people[9] have estimated that on the scale of  10−35
+  metres, any further attempt to probe to a smaller length scale will have no effect (adding more energy will instead create micro black holes, is one guess).
+
+Somebody then went “huh - that’s funny — remember those units that guy came up with 100 years ago? The length in that unit is approximately  10−35
+ metres.”
+
+That somehow got morphed into “OMG the Planck unit is the smallest possible unit of space!”
+
+I’ve then also seen this then applied to the Planck time — people then claim that the Planck time is the smallest possible unit of time….which is nonsense. There’s no reason to assert that.
+
+Also I’ve seen the same assertion made about the Planck charge — that it is the smallest possible unit of charge. Except,  qp=eα√
+ , where  α≈1137
+  …. so the electron charge ( −e
+ ) is several times smaller than the Planck charge! It’s trivial to show that this statement is utter nonsense.
+Tip 780: Bonus points go to the person (who shall remain nameless) who then asserted that since  lp
+  and  tp
+  are the smallest time and length scales, since the speed of light is  c=lptp
+ , that’s why the speed of light is an invariant….I mean….wow.
+
+It’s true that these time and length scales are so tiny not to be physically meaningful to us as humans— but at the moment, there is no evidence to attribute to them any special significance other than that which is seemingly coincidental.
+
+So to the question — is anything smaller than a Planck length?
+
+Well - I can give you a physical result which has a value smaller than the Planck length.
+
+In 1973, Jacob Bekenstein published a paper where he showed that the surface area of a black hole increases by  1Ap
+  for every bit of information which crosses the event horizon[10] .  1Ap
+  is the Planck Area — equal to  l2p
+ .
+
+The surface area of a sphere is given by  4πR2
+  .
+
+Therefore, the new surface area is given by  4πR2new=4πR2old+l2p
+ 
+
+Then:
+
+Rnew=R2old+l2p4π−−−−−−−−√
+ 
+
+Therefore the change in radius is given by  δR=Rnew−Rold
+ 
+
+δR=Rold1+l2p4πR2old−−−−−−−−√−Rold
+ 
+
+We then expand the brackets (since  Rold⋙lp
+  for any black hole), such that:
+
+δR≈Rold(1+l2p8πR2old)−Rold
+ 
+
+Therefore:
+
+δR≈l2p8πRold≪lp
+ 
+
+Therefore, via Bekenstein’s result, the change in radius of a black hole when 1 bit of information is added is much smaller than 1 Planck length (given that  R
+  for a typical black hole will be on the orders of thousands of km’s — approx  1040lp
+ )
+
+Now I know all those things here are pretty easy keep in mind this is only a fraction of a CBT session.
+Tip 781: I hate discord. They can't display formulas, it would look way easier if they would display.
+The Bobcat — 09/27/2023 5:18 PM
+Tip 782: ignore scarlet's ramblings 
+Nrmot the dev — 09/27/2023 5:19 PM
+Tip 783: discord is not geared towards mathematics. Discord is a platform for democracy that is totally not rigged
+Wasd YT — 09/27/2023 7:11 PM
+Tip 784: how did scarlet type all that without bypassing discord 2000 word limit 
+!Scarlet_ — 09/27/2023 8:19 PM
+Tip 785: Now am become magician, magician of Marisas 
+EnderReaper64 — 09/27/2023 8:53 PM
+Tip 786: Love democracy
+Fellun — 09/28/2023 1:29 AM
+Tip 787: Remember, polls are not rigged :trolling:
+Wasd YT — 09/28/2023 6:44 AM
+Tip 788; did you know I nearly fucked up the tip chain but noticed and edited it
+!Scarlet_ — 09/28/2023 4:56 PM
+Tip 789: you indeed did, you are still using a ; instead of a : lmfao
+Tip 790: Did you know that we could make silicon based lifeforms?
+
+Necessities for Silicon-Based Life:
+
+Silicon-based life would require specific environmental conditions and a fundamentally different biochemistry from carbon-based life. Given the abundance of silicon on Earth, it is conceivable that a planet with a high concentration of silicon compounds and suitable energy sources could support the development of silicon-based life. Unlike carbon, silicon forms stable compounds with oxygen, and the utilization of silicon-oxygen bonds could serve as the basis for the biochemical processes of silicon-based organisms.
+
+Structural Characteristics:
+
+In considering humanoid silicon-based life, we can speculate on some of the characteristics they might possess. As silicon is a solid at typical planetary surface temperatures, it is reasonable to assume that silicon-based organisms would be solid and rigid in structure. They may have a crystalline or mineral-like composition, providing stability and endurance. This could manifest as a humanoid form, with a bipedal stance, head, limbs, and a manipulative appendage similar to a hand, enabling tool use and complex interactions with the environment.
+
+Sensory Perception and Intelligence:
+
+Silicon-based life would require sensory organs to perceive the world around them. While the exact nature of their sensory apparatus is purely speculative, it is possible that their perception might be based on electromagnetic signals, similar to our visual and auditory systems. Given the efficiency of silicon in transmitting and processing electrical signals, it is conceivable that silicon-based organisms could possess highly advanced sensory capabilities and information processing systems, potentially leading to intelligent behavior.
+Wasd YT — 09/28/2023 5:19 PM
+Tip 791: Mathematics is an area of knowledge that includes the topics of numbers, formulas and related structures, shapes and the spaces in which they are contained, and quantities and their changes. These topics are represented in modern mathematics with the major subdisciplines of number theory,[1] algebra,[2] geometry,[1] and analysis,[3][4] respectively. There is no general consensus among mathematicians about a common definition for their academic discipline.
+
+Most mathematical activity involves the discovery of properties of abstract objects and the use of pure reason to prove them. These objects consist of either abstractions from nature or—in modern mathematics—entities that are stipulated to have certain properties, called axioms. A proof consists of a succession of applications of deductive rules to already established results. These results include previously proved theorems, axioms, and—in case of abstraction from nature—some basic properties that are considered true starting points of the theory under consideration.[5]
+
+Mathematics is essential in the natural sciences, engineering, medicine, finance, computer science and the social sciences. Although mathematics is extensively used for modeling phenomena, the fundamental truths of mathematics are independent from any scientific experimentation. Some areas of mathematics, such as statistics and game theory, are developed in close correlation with their applications and are often grouped under applied mathematics. Other areas are developed independently from any application (and are therefore called pure mathematics), but often later find practical applications.[6][7] The problem of integer factorization, for example, which goes back to Euclid in 300 BC, had no practical application before its use in the RSA cryptosystem, now widely used for the security of computer networks.
+Cerbs — 09/29/2023 9:46 AM
+Tip 792: ignore math, bash your face against a problem until you solve it or an FBI raid ruins your plans.
+:Marisad: — 09/29/2023 12:55 PM
+Tip 793: @Nrmot the dev add a minigame so that you have to solve math to craft circuits
+!Scarlet_ — 09/29/2023 4:21 PM
+Tip 794:
+Image
+Wasd YT — 09/29/2023 4:22 PM
+Tip 795: someone get us to 800 tips
+!Scarlet_ — 09/29/2023 4:23 PM
+Tip 796: The person below me will always get marisex :trolling: 
+Wasd YT — 09/29/2023 4:25 PM
+Tip 797: The statement above is false, the statement above me will not get marisex
+!Scarlet_ — 09/29/2023 6:26 PM
+Tip 798: My phone has 1% my phone will commit suicide any second now:TenshiApproved:
+Tip 799: It's not dead yet
+!Scarlet_ — 09/29/2023 6:30 PM
+Tip 800: HAHAHAHA you have fallen for my troll :trolling: my tip  above was in one message meaning it only counted as one, the "Tip 799:" was within the message itself :yuukainsanae: :idk_who_tf_this_is:
+ubiquituum — 10/01/2023 8:00 AM
+Tip 825: what the fuck is a cunny?
+Cerbs — 10/01/2023 11:18 AM
+Tip 826: cunny; the female equivalent of calling semen 'cummies'
+ubiquituum — 10/01/2023 11:21 AM
+Tip 827: oh...
+Wasd YT — 10/01/2023 11:36 AM
+Tip 828: my bday in two days :trollge_animated:
+!Scarlet_ — 10/01/2023 11:52 AM
+Tip 829: Too old concept, there is a new meaning now‼️
+TheNewGuy — 10/01/2023 11:59 AM
+tip 830: sin as much as possible, sinning at least ten times daily is the doctor-suggested sin dosage
+8-Bit — 10/01/2023 1:59 PM
+Tip 831: Greate is an absolute abomination to both the Gregic Followers and the filthy Create Followers
+Nrmot the dev — 10/01/2023 2:11 PM
+Tip 832: Greate NTM TNG :trolley: :skulle: 
+Cerbs — 10/01/2023 2:12 PM
+Tip 833: Better RLDawnGreate 2: All The NTMs 69 the TNGcraft
+ubiquituum — 10/01/2023 2:15 PM
+Tip 834: Tip 835 is Orwellian propaganda 
+blåhaj — 10/01/2023 5:04 PM
+tip 835: tip 834 is orwellian propaganda
+Nrmot the dev — 10/01/2023 5:06 PM
+Tip 836: Quantum Superposition
+!Scarlet_ — 10/01/2023 5:20 PM
+Tip 837: Cunny will save us all :SurprisedBirb: (Nvm the emoji is barack) The heat death of the universe is nothing against the cnuuy 
+blåhaj — 10/01/2023 5:28 PM
+tip 838: balls
+!Scarlet_ — 10/01/2023 5:28 PM
+Tip 839: Cunny survives at last, it's too powerful
+Red Egg — 10/01/2023 5:28 PM
+tip 840: do not listen to any tip before or after this tip
+blåhaj — 10/01/2023 5:28 PM
+tip 841: marisex
+!Scarlet_ — 10/01/2023 5:29 PM
+Tip 842: No bnuuy cnuuy for you
+ubiquituum — 10/01/2023 5:29 PM
+Tip 843: @blåhaj were you in auby server?
+blåhaj — 10/01/2023 5:30 PM
+tip 844: yeah i actually was
+Red Egg — 10/01/2023 5:30 PM
+Tip 845: nuh uh
+blåhaj — 10/01/2023 5:31 PM
+tip 846: MARISEX, I WANT MARISEX!!!!!!
+!Scarlet_ — 10/01/2023 5:31 PM
+Tip 847: write faster
+ubiquituum — 10/01/2023 5:32 PM
+Tip 848: lol :3, i know you but you don't know me... were you bruh "guy" by chance, just out of curiosity since i don't remember you exactly :3
+blåhaj — 10/01/2023 5:32 PM
+tip 849: ok 
+blåhaj — 10/01/2023 5:32 PM
+tip 850: no i was gravel
+Red Egg — 10/01/2023 5:33 PM
+Tip 851: (insert text) 
+!Scarlet_ — 10/01/2023 5:34 PM
+tip 852: What secrets are being told here... what is auby server and how do I get rid of it 
+Red Egg — 10/01/2023 5:35 PM
+Tip 853: nuh uh
+blåhaj — 10/01/2023 5:35 PM
+tip 854:cum
+blåhaj — 10/01/2023 5:42 PM
+tip 855: balls
+!Scarlet_ — 10/01/2023 5:42 PM
+Tip 856: Rongmario my beloved
+blåhaj — 10/01/2023 5:42 PM
+tip 857: penis
+ubiquituum — 10/01/2023 5:43 PM
+tip 858: scarlet person, why do you like cunny if you are a gay femboy?
+blåhaj — 10/01/2023 5:43 PM
+tip 859: gay femboys? marisex
+!Scarlet_ — 10/01/2023 5:44 PM
+Tip 860: Who said I am gay :archbtw:
+blåhaj — 10/01/2023 5:44 PM
+861: g a e
+!Scarlet_ — 10/01/2023 5:44 PM
+Tip 862: YOU are gae
+ubiquituum — 10/01/2023 5:45 PM
+tip 863: your bio calls you a femboy fag, that implies homosexuality
+blåhaj — 10/01/2023 5:45 PM
+tip 864: none of us here are straight, none of us
+ubiquituum — 10/01/2023 5:45 PM
+tip 865: why is everyone here a femboy and why am i contributing to that number
+!Scarlet_ — 10/01/2023 5:46 PM
+Tip 866: only cause I am a femboy and a fag doesn't mean I am gay
+Image
+blåhaj — 10/01/2023 5:46 PM
+tip 867: balls 
+tip 868: marisex cum
+tip 869: cum 
+blåhaj — 10/01/2023 5:47 PM
+tip 870: there is no way you're straight
+ubiquituum — 10/01/2023 5:47 PM
+tip 871: my honest reaction
+Image
+!Scarlet_ — 10/01/2023 5:48 PM
+tip 872:
+Image
+blåhaj — 10/01/2023 5:48 PM
+tip 873: smash harder than marisa
+!Scarlet_ — 10/01/2023 5:48 PM
+Tip 874: You are calling me gay not me you 💀💀
+blåhaj — 10/01/2023 5:49 PM
+tip 875: g a e
+ubiquituum — 10/01/2023 5:49 PM
+tip 876: dick extraction
+blåhaj — 10/01/2023 5:50 PM
+tip 877: that's called masturbating
+ubiquituum — 10/01/2023 5:50 PM
+tip 878: my doctor did that to me once
+blåhaj — 10/01/2023 5:50 PM
+tip 879: did you get a cum cramp
+ubiquituum — 10/01/2023 5:51 PM
+tip 880: what is cum (im really tired, imma go to sleep :3)
+Image
+blåhaj — 10/01/2023 5:51 PM
+tip 881: semen
+!Scarlet_ — 10/01/2023 5:54 PM
+Tip 882: Now that those are gone we can finally talk about gamma radiation. Gamma decay is the third type of radioactive decay. Unlike the two other types of decay, it does not involve a change in the element. It is just a simple decay from an excited to a lower (ground) state. In the process of course some energy is released that is carried away by a photon. Similar processes occur in atomic physics, however there the energy changes are usually much smaller, and photons that emerge are in the visible spectrum or x-rays.
+
+The nuclear reaction describing gamma decay can be written as
+
+AZX∗→AZX+γ
+ 
+where ∗ indicates an excited state.
+
+We have said that the photon carries aways some energy. It also carries away momentum, angular momentum and parity (but no mass or charge) and all these quantities need to be conserved. We can thus write an equation for the energy and momentum carried away by the gamma-photon.
+
+From special relativity we know that the energy of the photon (a massless particle) is
+
+E=m2c4+p2c2−−−−−−−−−−√→E=pc
+ 
+(while for massive particles in the non-relativistic limit  v≪c
+  we have  E≈mc2+p22m
+ .) In quantum mechanics we have seen that the momentum of a wave (and a photon is well described by a wave) is  p=ℏk
+  with  k
+  the wave number. Then we have
+
+E=ℏkc=ℏωk
+ 
+This is the energy for photons which also defines the frequency  ωk=kc
+  (compare this to the energy for massive particles,  E=ℏ2k22m
+ ).
+
+Gamma photons are particularly energetic because they derive from nuclear transitions (that have much higher energies than e.g. atomic transitions involving electronic levels). The energies involved range from  E∼.1÷10MeV
+ , giving  k∼10−1÷10−3fm−1
+ . Than the wavelengths are  λ=2πk∼100÷104fm
+ , much longer than the typical nuclear dimensions.
+
+Gamma ray spectroscopy is a basic tool of nuclear physics, for its ease of observation (since it’s not absorbed in air), accurate energy determination and information on the spin and parity of the excited states.
+ubiquituum — 10/01/2023 5:56 PM
+tip 883: @!Scarlet_ is liking femboys gay?
+!Scarlet_ — 10/01/2023 5:58 PM
+Tip 884: sure, as a man ofc 
+oliwier509 — 10/01/2023 6:10 PM
+Tip 885: doki doki waku waku
+:Marisad: — 10/01/2023 10:58 PM
+Tip 886: mune ga takanaru watashi no kokoro ubau no wa anata
+blåhaj — 10/01/2023 10:58 PM
+tip 887: maricock
+:Marisad: — 10/01/2023 10:59 PM
+Tip 888: 888
+blåhaj — 10/01/2023 11:00 PM
+tip 889: balls
+Lilirine — 10/02/2023 12:55 AM
+Tip 890: cock
+blåhaj — 10/02/2023 1:05 AM
+tip 891:marinuts 
+Cerbs — 10/02/2023 1:25 AM
+Tip 892: If enjoying getting stepped on is wrong, you're definitely not right.
+!Scarlet_ — 10/02/2023 2:03 AM
+Tip 893: common @blåhaj wrong tip number moment
+blåhaj — 10/02/2023 2:24 AM
+tip 894: post this in r/feedthememes for free karma
+:Marisad: — 10/02/2023 4:02 AM
+Tip 895: include me in the screenshot
+!Scarlet_ — 10/02/2023 4:47 AM
+Tip 896: Did I ever mention I like cunny? No? Now you do.
+oliwier509 — 10/02/2023 5:50 AM
+Tip 897: Remember, you need to read every tip before you even TRY to survive this pack
+:Marisad: — 10/03/2023 1:06 AM
+Tip 898:
+Image
+Cerbs — 10/03/2023 3:51 AM
+Tip 899: This situation has long since spiraled out of control
+Cerbs — 10/03/2023 3:59 AM
+Tip 900: pinecones are an excellent source of food
+ubiquituum — 10/03/2023 5:07 AM
+tip 901: cofe
+Image
+:Marisad: — 10/03/2023 5:46 AM
+Tip 902: mods are asleep, post spaghetti eaten unorthodoxily to anger the italians 🤌 
+Image
+Nrmot the dev — 10/03/2023 7:02 PM
+Tip 903: i am not guilty of using an alt to boost the server
+Cabled — 10/03/2023 7:02 PM
+Tip 904: 
+ :marisex_animated:
+!Scarlet_ — 10/03/2023 7:03 PM
+Tip 905: :SurprisedBirb:
+Cabled — 10/03/2023 7:04 PM
+Tip 906: Nrmot isn't real and is an AI program made by @Marisex AI to take over the world
+Wasd YT — 10/03/2023 7:25 PM
+Tip 907: nrmot will rework the periodic table but he doesn't know the chemical symbols:acidic:
+Nrmot the dev — 10/03/2023 7:26 PM
+Tip 908: me when i have a spreadsheet of the periodic table
+Wasd YT — 10/03/2023 9:18 PM
+Tip 909: me when I have spent 30 hr memorising the periodic table so I don't need to refer, I can just remember. For example sodium is Na
+Nrmot the dev — 10/03/2023 9:20 PM
+Tip 910: Im still planning to add elements up to element 1000 :ghosttroll:
+Wasd YT — 10/03/2023 9:21 PM
+Tip 911: define a compound. Now! Or no greg
+Tip 912: me realizing it was. Funny number 9/11 haha
+Nrmot the dev — 10/03/2023 9:26 PM
+Tip 913: Cringium, Cg is an element with 177 protons, and 369 neutrons, with atomic mass of around 546. The electron configuration for Cringium is at electron level 6 and the g block, full form is 1s2 2s2 2p6 3s2 3p6 4s2 3d10 4p6 5s2 4d10 5p6 6s2 4f14 5d10 6p6 7s2 5f14 6d10 7p6 8s2 5g18 6f14 7d10 8p6 9s2 6g7 
+Wasd YT — 10/03/2023 9:27 PM
+Tip 914: greegium: a element that has the properties of a solid, and is greggy with non-newtonian fluid. Atomic mass is 36, go figure
+Nrmot the dev — 10/03/2023 9:29 PM
+Tip 915: You are required to type the electron configuration of this element before you can build the Marisex Machine 10X
+
+For verification purposes 
+!Scarlet_ — 10/03/2023 11:52 PM
+Tip 916: Cringium sounds cringe~ You should put PeterKrut in the Cringium's tool tip
+Wasd YT — 10/04/2023 6:39 AM
+Tip 917: don't forget to complete the project CBT chaptcha to ensure you are not a son of mekanism
+Judith the Steampunker — 10/04/2023 11:43 AM
+Tip 918: infinite mokou reaction memes pt. 11
+:Marisad: — 10/05/2023 4:15 AM
+Tip 919: mi wile unpa e jan Malisa.
+Tip 920: ni li seme? nasin seme la mi ken weka e ijo?
+oliwier509 — 10/05/2023 4:46 AM
+Tip 921: Your world file will be fucked up in 2-3 business days 
+ubiquituum — 10/05/2023 5:52 AM
+tip 922: toki poopoona
+:Marisad: — 10/05/2023 3:54 PM
+Tip 923: https://tenor.com/view/toki-pona-your-mom-breaking-bad-gif-25546594
+!Scarlet_ — 10/05/2023 11:48 PM
+Tip 924: The crab in the Minecraft mob vote is objectively the best choice, if you do not agree you should Greg yourself.:TenshiApproved: 
+Nrmot the dev — 10/05/2023 11:52 PM
+Tip 925: The Minecraft Mob vote does not exist. There's only the Greg Mob Vote.
+!Scarlet_ — 10/05/2023 11:59 PM
+Tip 926: I don't play vanilla anymore either, though every kid grows up with vanilla Minecraft, we have to direct them in a good future so they can become Greg enthusiasts
+:Marisad: — 10/06/2023 12:00 AM
+Tip 927: fuck glow squids
+8-Bit — 10/06/2023 12:01 AM
+Tip 928: fuck phantoms
+:Marisad: — 10/06/2023 12:03 AM
+Tip 928: mob votes is a way for microsoft to polarise the community, because controversy is the only thing keeping vanilla alive
+Tip 929: why not add all the mobs from the mob votes? why can we only choose one?
+Tip 930: is the entirety of mojang not as capable as a single modder? i don't think so
+Tip 931: i forgot to take my schizo meds. on an unrelated note, my girlfriend (kirisame marisa) who have previously left me without saying anything is back 🥳 
+Judith the Steampunker — 10/06/2023 12:15 AM
+Tip 932: Tips and tricks branch is at Tip 557, which is 375 tips behind
+8-Bit — 10/06/2023 12:20 AM
+Tip 933: Someone should update the tips branch
+Nrmot the dev — 10/06/2023 12:20 AM
+Tip 934: Remindered.
+
+Will be fixed tomorrow at 6 PM PhST
+8-Bit — 10/06/2023 12:20 AM
+Tip 935: g o o d.
+:Marisad: — 10/06/2023 1:08 AM
+Tip 936: :arch::steamage::steamage:
+!Scarlet_ — 10/06/2023 7:00 PM
+Tip 937: 
+
+Anything adamantine is pretty much unbreakable and invulnerable. Adamantine substances also tend to be bright and shiny like diamonds. When used figuratively, adamantine can describe something unbreakable.
+
+In Chemistry
+
+Adamantane
+
+Adamantane is a colorless, crystalline chemical compound with a camphor-like odor. With a formula C10H16.
+
+it is a cycloalkane and also the simplest diamondoid.
+
+Adamantane molecules consists of three connected cyclohexane rings arranged in the "armchair" configuration.
+
+It is unique in that it is both rigid and virtually stress-free.
+
+Adamantane is the most stable among all the isomers with formula C10H16, which include the somewhat similar twistane.
+
+The spatial arrangement of carbon atoms in the adamantane molecule is the same as in the diamond crystal. 
+Nean — 10/06/2023 10:19 PM
+Tip 938: Remember to clean your machines regularly or they will have a chance to void outputs! You should keep a large stockpile of isopropyl alcohol in case your machines get dirty.
+!Scarlet_ — 10/06/2023 10:22 PM
+Tip 939: Murder drones pfp spotted, opinion validated
+:Marisad: — Yesterday at 1:56 AM
+Tip 940: cu........................
+
+CUNNY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+
+UGHHGHH GOOODODDDDDD SWEET CUNNY I WANT THAT... unnnhh... FRESH PISSy SMEELLLLL
+I WANT TO LICK AND suck and LICK AND SUCK FINGER AND LIKC AND FINGER
+LICKCLICKLICKLICKCLIKCLCICIKCLCKLCLKCLICKCKCKCKKKKK UUGGNNHGHHHHH GOOOOODDD
+FFFUUUUUUCCCCKCKKKKKK
+th- tth-th---hh...
+that...
+C
+U
+N
+N
+Y
+!!!!!!!!!!!!!!!!!!
+HERE!!! uaggghh... take my..
+...MMMMmmMYY PONOS
+to your
+y-y-y- your- your-
+YOUR vvvvvvvVAGOOOO
+and
+hmmmmmmmmmmmmmmmmmmmmmmmmmmm CACAAAAAAAAAAAA
+LET ME
+J-J- j-j-j-j-jjj---j-jj- g gg--gh-g-jjg----ffffffffkkhkhhhhhh
+jj--jj-- J-J-J-J-JJ-J--
+JJAAAAAAAMMMMMM
+IIIIIIIIIIIITTTTT
+IIIIIIIIIIINNNNNNN
+NNNGGGGGGAAAAAAAAAAAAAAAAHHHHHHHHHHHHHHHHHH
+MY CUTE SWEET LITTLE
+CCCCCUUUNNNNNNNNNNNNNYYYYYY!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+I'M GONNA CUUUUUUUUUUUUMMMMMMMMMMMMMMMM
+NNGNGGUGUUUHHH
+HNNGGHHAHAAHHH
+uuuUUUuunnhhh.. ugh....
+huhh... huhh... huhh...
+8-Bit — Yesterday at 10:14 AM
+Tip 941: i want to end my life and the lives of others.
+Judith the Steampunker — Yesterday at 10:48 AM
+Tip 942: Tip 940 is deranged
+blåhaj — Yesterday at 5:09 PM
+tip 943: tip 942 is correct
+!Scarlet_ — Yesterday at 9:38 PM
+Tip 944: Tip 940 is extraordinarily based and cunnypilled
+8-Bit — Yesterday at 9:50 PM
+Tip 945: Ignore Tip 943
+blåhaj — Yesterday at 10:09 PM
+tip 946: jizzballs
+Nrmot the dev — Yesterday at 10:10 PM
+tip 947: we are going to reach tip 1000. Time to finally update the tips at the wiki because i totally have dementia
+blåhaj — Yesterday at 10:11 PM
+tip 948: indeed we will, only time will tell who gets tip 1000 and i sure hope a deserving person gets it 
+8-Bit — Yesterday at 11:59 PM
+Tip 949: Can we all agree that once we get to Tip 999, we lock down the channel, right?
+blåhaj — Today at 12:12 AM
+tip 950: lock it at tip 1024 because funny
+Nrmot the dev — Today at 12:14 AM
+tip 951: no.
+
+the tips channel will only be locked if we reached the 32 bit integer limit :trolling:
+and no you can't do the trick known as tip 952-2000000000 thats illegal 
+:Marisad: — Today at 12:50 AM
+Tip 952: jan ale o, sina sona ala sona e ni: lon unpa pi jan mije en soweli meli Pokemon la, soweli Wapolejon li pona nanpa wan tawa jan. soweli Wapolejon li lon kulupu pi soweli ma. kin la meso ona li sewi 3"03', li suli 63.9lb. tan ni la ona li suli, li ken kama jo e unpa palisa jan. sina ken unpa suli e ona tan ni: ona li jo e open pi nanpa lon pi mute suli, e awen pi telo pakala. soweli Wapolejon li wile unpa la ona li pana e telo tan ni, sijelo ona li tan telo. sina ken unpa e ona lon tenpo suli, li kama pakala ala. ona li ken kama sona e wawa ni: kama jo wawa, en lukin suwi, en wawa awen, kama jo olin, en linja pakala. ona kin li jo ala e linja selo, li len ala e nena sijelo. tan ni la wile sina li kama pona. ona li sin e wawa ona kepeken telo tan wawa ni: selo telo en moku telo. soweli Pokemon ante li kama ala sama ni. kin la sona pona ni: sina pana mute la, soweli Wapolejon sina li kama walo. lon la soweli Wapolejon li tawa unpa palisa jan. awen wawa suli en nanpa lon suli en awen telo. tan ni la ona lon tenpo ale li ken kama jo e unpa palisa pi sijelo ale pi suli ale, li kama sin kin.
+Cerbs — Today at 12:51 AM
+Tip 953: Using unsigned data types is a far superior idea with no caveats or flaws.
+Nrmot the dev — Today at 1:08 AM
+Tip 954: google 128 bit floating number limit :trolling:
+:Marisad: — Today at 1:23 AM
+Tip 955: storing numbers as a string :trolling:
+Nrmot the dev — Today at 1:25 AM
+Tip 956: find the integral of this string :trolling: 
+Image
+!Scarlet_ — Today at 1:26 AM
+Tip 957: Formula detected, I have been summoned
+Nrmot the dev — Today at 1:26 AM
+Tip 958: AP Math Undergraduate detected
+:Marisad: — Today at 1:26 AM
+Tip 959: i found it 
+Image
+Nrmot the dev — Today at 1:27 AM
+Tip 960: ultramegatrolley
+:Marisad: — Today at 1:27 AM
+Tip 961: i use neovim btw
+Nrmot the dev — Today at 1:28 AM
+Tip 962: Methemetics
+Image
+!Scarlet_ — Today at 1:29 AM
+Tip 963: Nuclear Fusion Reaction
+
+Let’s take a look at the D-T reaction:
+
+
+Here, a Deuterium atom (2.01410178 amu) and a Tritium atom (3.01604927 amu) fuses to form a stable Helium atom (4.00260325 amu) and releases a neutron (1.00866492) in the process along with an energy of xxxx.xxxx MeV (we will calculate it in the following steps).
+
+Now, the rest mass of the reactants = Mr
+
+= mass(Deuterium) + mass( Tritium)
+
+= 2.01410178 + 3.01604927 amu = 5.03015105 amu
+
+And similarly, the rest mass of the products = Mp
+
+= mass(Helium) + mass(neutron)
+
+= 4.00260325 + 1.00866492 amu = 5.01126817 amu
+
+Difference in mass observed = Mr - Mp = 0.01888288 amu
+
+Energy equivalent to 1 amu = 931.4812 MeV ( from E = mc^2)
+
+So, the amount of energy released in this fusion reaction = 17.58904772 MeV
+Tip 964: Superposition theorem:
+Image
+Image
+Image
+!Scarlet_ — Today at 1:38 AM
+Tip 965: Here this is easier to read: It is found empirically that as long as the amplitudes of waves in most media are small, two waves in the same physical location don’t interact with each other. Thus, for example, two waves moving in the opposite direction simply pass through each other without their shapes or amplitudes being changed. When collocated, the total wave displacement is just the sum of the displacements of the individual waves. This is called the superposition principle. At sufficiently large amplitude the superposition principle often breaks down — interacting waves may scatter off of each other, lose amplitude, or change their form.
+
+Interference is a consequence of the superposition principle. When two or more waves are superimposed, the net wave displacement is just the algebraic sum of the displacements of the individual waves. Since these displacements can be positive or negative, the net displacement can either be greater or less than the individual wave displacements. The former case, which occurs when both displacements are of the same sign, is called constructive interference, while destructive interference occurs when they are of opposite sign.
+
+Figure  1.4.1
+ : .5: Superposition (lower panel) of two sine waves (shown individually in the upper panel) with equal amplitudes and wavenumbers  k1=4 and k2=5
+ . 
+Image
+Tip 966: Alr, I'm done. I'll piss off now again. (English grammar:SurprisedBirb:) 
+Image
+8-Bit — Today at 9:30 AM
+Tip 967: I remember for my 10th grade English class, one of the first essays we had to write in that class, we got to choose the topic. Now, at the time, I was interested in things like Schrödinger’s Cat, so I decided to write it on that. Little did I know, Schrödinger’s Cat was a concept that was heavily tied to Quantum Superposition(the idea that certain particles were essentially in two states at once(not really, but that’s the basic understanding)). Little did I know, I had just embarked on a one week journey into Quantum Physics in the 9th Grade(I was in advanced classes, so I was taking a 10th grade class in the 9th grade). It was actually a decent paper coming from someone who had previously never even touched Quantum Theory. But whether it was good or not was out of the question, considering the teacher wasn’t an expert on quantum physics, I got a 100 off the bat, because the moment I started mentioning special particles and different theories, he was clueless.
+Wasd YT — Today at 10:39 AM
+Tip 968: POV: you fucked up the tip chain 
+Cerbs — Today at 11:18 AM
+Tip 969: There is a percent chance that wild cows will drop end game materials on death, kill them all.
+Nrmot the dev — Today at 11:19 AM
+Tip 970: :trolling: They will drop cbt:endgame_item that does nothing and is useless 
+Cerbs — Today at 11:50 AM
+Tip 971: Throwing Glass is a perfectly viable combat option, and don't let your friends forget it.
+Cabled — Today at 3:10 PM
+Tip 972: Sex
+Wasd YT — Today at 3:20 PM
+Tip 973: the above statement is true
+Judith the Steampunker — Today at 5:55 PM
+Tip 974: is someone gonna update the tips and tricks branch
+Tip 975: we are 25 tips away from 1000 and its still stuck at 557
+Tip 976: :idk_who_tf_this_is: 
