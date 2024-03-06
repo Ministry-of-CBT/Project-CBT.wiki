@@ -2557,3 +2557,348 @@ Judith the Steampunker — Today at 5:55 PM
 Tip 974: is someone gonna update the tips and tricks branch
 Tip 975: we are 25 tips away from 1000 and its still stuck at 557
 Tip 976: :idk_who_tf_this_is: 
+Tip 977: Done https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT
+GitHub
+[Tips and tricks for Project CBT](https://github.com/Ministry-of-CBT/Project-CBT/wiki/Tips-and-tricks-for-Project-CBT)
+Project CBT - The go-to modpack if you want to destroy your sanity, with cringe and bullshit torture - Ministry-of-CBT/Project-CBT
+Tips and tricks for Project CBT
+blahaj3_ — 10/08/2023 6:33 PM
+tip 978: noice
+tip 979: now to get to tip 1000
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 10/08/2023 6:43 PM• @Ministry of CBT
+tip 980: i am totally not copypasting code and just renaming it to different shit
+Judith the Steampunker judiththesteampunker — 10/08/2023 6:57 PM
+Tip 981: whats that supposed to mean :trolley:
+Tip 982: we are less than 20 tips from 1000
+Tip 983: now to get to tip 10000 :trolley:
+Tip 984: infinite mokou reaction memes pt. 12
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 10/08/2023 6:59 PM• @Ministry of CBT
+Tip 985: my copypasting trolling caused multiblocked to have a skill issue and crashed when i tried to edit the recipe ingame :ghosttroll: 
+Judith the Steampunker judiththesteampunker — 10/08/2023 6:59 PM
+Tip 986: haha L
+Tip 987: is 789 reversed (i am running out of ideas)
+Tip 988: :corrupted: 
+Tip 989: :GAMING:
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 10/08/2023 7:03 PM• @Ministry of CBT
+Tip 990: what is this crash and how do i get rid of it?
+---- Minecraft Crash Report ----
+// Lolis deobfuscated this stacktrace using MCP's stable-39 mappings.
+// Don't do that.
+
+Time: 2023-10-08 19:02:17 SGT
+Description: Updating screen events... (11 KB left)
+Expand
+message.txt
+61 KB
+Judith the Steampunker judiththesteampunker — 10/08/2023 7:04 PM
+Tip 991: what the fuck
+Tip 992: @🌸Nrmot (✨Shadow Government✨)🌸 what does that mean lmoa
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 10/08/2023 7:05 PM• @Ministry of CBT
+Tip 993: Multiblocked straight up refused to load the GUI when i tried to edit the recipe ingame
+Judith the Steampunker judiththesteampunker — 10/08/2023 7:05 PM
+Tip 994: skill issue lmao
+Tip 995::chestroll:
+Tip 996: :GAMING:
+Tip 997: :slurp: mfw crack
+Wasd YT wasd.yt — 10/08/2023 7:08 PM
+Tip 998: dibs
+Tip 999: one more
+Tip 1000: I got it
+Judith the Steampunker judiththesteampunker — 10/08/2023 7:08 PM
+Tip 1001: infinite mokou reaction memes pt. 13
+Tip 1002: ignore Tip 945 and Tip 944, both are deranged
+Tip 1003: Tip 938 is fake, do not clean your machines 
+Leveret gregflop — 10/08/2023 7:13 PM
+Tip 1004: sex
+blahaj3_ — 10/08/2023 7:25 PM
+tip 1005: yummy yummer
+tip 1006: jizz amd spunk but cum, also ignore tip 1002, it is doesnt exist
+Judith the Steampunker judiththesteampunker — 10/08/2023 7:26 PM
+Tip 1007: ignore tip 1006
+Wasd YT wasd.yt — 10/08/2023 7:35 PM
+Tip 1008: take a moment to appreciate the stunning textures of project CBT (designed by yours truly)
+diego26007 — 10/08/2023 9:23 PM
+Tip 1009: sqrt(i) = 1/sqrt(2) + i/sqrt(2) 
+Tip 1010: 10 is the best number, prove me wrong
+blahaj3_ — 10/08/2023 9:28 PM
+tip 1011: the owner of tip 1007 gets no cum 
+I may be stupid incognito9459 — 10/08/2023 10:37 PM
+Tip 1012: kijeteJANtakalu
+Image
+blahaj3_ — 10/08/2023 10:51 PM
+tip 1013: balls
+diego26007 — 10/08/2023 11:42 PM
+Tip 1014: Find the value of (-1)! for free Marisex 
+blahaj3_ — 10/09/2023 12:07 AM
+Tip 1015: this is the real value of (-1)!
+Image
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 10/09/2023 6:17 AM• @Ministry of CBT
+Tip 1016: "Damn what a fatass advertisement" - Scarlet (This tip was 1984ed due to breaking the tip chain  with a no tip message)
+Iké modrome — 10/09/2023 1:19 PM
+Tip 1017: I guess the real CBT was the friends we made along the way
+Wasd YT wasd.yt — 10/09/2023 2:08 PM
+Tip 1018: play project CBT, no ads, and no shameless plugs
+I may be stupid incognito9459 — 10/09/2023 3:46 PM
+Tip 1019:
+Image
+᲼᲼ 8bitkyanii — 10/09/2023 9:07 PM
+Tip 1020: Pay 99 cents for an 99%* Ad-Free experience!
+(1% may or may not contain 99% Ads)
+᲼᲼ 8bitkyanii — 10/10/2023 2:43 AM
+Tip 1021: It takes approx. 687 Hours to reach EV
+I may be stupid incognito9459 — 10/10/2023 4:11 AM
+Tip 1022: Hi, Korisnik!
+Scarlet_ ._.scarlet — 10/10/2023 3:11 PM
+Tip 1023: You got cancer? Just play CBT. The mutated cells get deatomized by the gregness.
+I may be stupid incognito9459 — 10/10/2023 4:39 PM
+Tip 1024: 2^10 
+Wasd YT wasd.yt — 10/10/2023 5:05 PM
+Tip 1025: turn the volume of greggy creatures all they way to max, for a optimized gaming experience, and being a true sln of Greg tech
+PeterKrut krutpeter — 10/11/2023 2:00 PM
+Tip 1026: If you can't find anything interesting, stop being stupid.
+Wasd YT wasd.yt — 10/11/2023 3:15 PM
+Tip 1027: @🌸Nrmot (✨Shadow Government✨)🌸 shadow government this shit
+Ghostly_Ghst tymekin — 10/11/2023 9:16 PM
+Tip 1028: OP is gay
+᲼᲼ 8bitkyanii — 10/12/2023 3:17 AM
+Tip 1029: @🌸Nrmot (✨Shadow Government✨)🌸 Please 1984 this guy and his message
+᲼᲼ 8bitkyanii — 10/12/2023 8:48 AM
+Tip 1030: Tips are likely useless. You will occasionally find one or two decent ones that will improve your experience, but it is unlikely. 
+Wasd YT wasd.yt — 10/12/2023 2:16 PM
+Tip 1031: remember to use power generation mods
+I may be stupid incognito9459 — 10/12/2023 3:55 PM
+Tip 1032: :.|:;
+Judith the Steampunker judiththesteampunker — 10/12/2023 5:45 PM
+Tip 1033: Tip 1032 does not exist
+Cerbs cerbs — 10/12/2023 10:37 PM
+Tip 1034: My child read the word "GregTech"
+
+My child read the word GregTech on a internet comment. So he showed his hammer in the air and said "Look at my bee bee boo boo boo GregTech". I asked where he heard that word and he said the first time was a YouTube video with Minecraft Steve pushing his wrench around saying it was his GregTech. I hope you internet people are proud because my child is motherfucking nine. Why is this world so cold? I see you. Before you scroll please do not turn your head. Help me
+I may be stupid incognito9459 — 10/13/2023 5:28 AM
+Tip 1035: chess battle advanced
+᲼᲼ 8bitkyanii — 10/13/2023 6:14 AM
+Tip 1036: Chuck Norris threw a grenade and killed 50 people, then it exploded
+Tip 1037: Chuck Norris hit 11 out of 10 targets with 9 bullets
+Tip 1038: Chuck Norris once fought Superman. The loser had to wear his underwear on top of his pants
+oliwier509 — 10/13/2023 10:04 PM
+Tip 1039: low_quality_loonboon.mp3
+blahaj3_ — 10/14/2023 8:57 PM
+Tip 1040: chuck norris can kill your imaginary friends
+blahaj3_ — 10/17/2023 7:04 PM
+tip 1041: this is equal to (2^10) +17 
+Wasd YT wasd.yt — 10/18/2023 7:03 AM
+Tip 1042: @proud voters for pining :trolling: :trolling: :trolling:
+Scarlet_ ._.scarlet — 10/18/2023 3:51 PM
+Tip 1043: FUCK SIN, CON, AND TAN I HATE ALL OF YOU RAAAAAAAAAAAAAAAAAA
+᲼᲼ 8bitkyanii — 10/19/2023 3:15 AM
+Tip 1044: To use mekanism is a SIN, as there are plenty of CONs to using it, like how it's completely unrealistic. Now GregTech, on the other hand, will give you a sick TAN
+Scarlet_ ._.scarlet — 10/19/2023 4:17 AM
+Tip 1045: damn, my man got all achievements in trigonometry (also, I got it wrong, it wasn't Con it's Cos, FUCK COS FUCK COS FUCK COS.)
+Scarlet_ ._.scarlet — 10/19/2023 4:57 PM
+Tip 1046: Bnuuy Cnuuy
+Scarlet_ ._.scarlet — 10/19/2023 7:56 PM
+Tip 1047: I do not know who hacked my account here, but I now love Sin, Cos, and Tan
+I may be stupid incognito9459 — 10/20/2023 5:03 PM
+Tip 1048: marisa cheese
+Image
+blahaj3_ — 10/20/2023 5:47 PM
+tip 1049: is the marisa cheese made of marisacum i can marisasex into marisex
+I may be stupid incognito9459 — 10/20/2023 8:44 PM
+Tip 1050: marismegma
+blahaj3_ — 10/20/2023 9:00 PM
+tip 1051: marisa balls
+Judith the Steampunker judiththesteampunker — 10/23/2023 8:59 AM
+Tip 1052: infinite mokou reaction memes pt. 14
+oliwier509 — 10/28/2023 8:06 PM
+Tip 1053: the tip channel is dead, this is so sad. Someone should post instructions how to cook meth to revive the tip channel.
+I may be stupid incognito9459 — 10/28/2023 9:45 PM
+Tip 1054:
+᲼᲼ 8bitkyanii — 10/28/2023 9:49 PM
+Tip 1055: I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth. I love meth.
+Scarlet_ ._.scarlet — 10/29/2023 5:43 AM
+Tip 1056: The Riemann zeta function is an extremely important special function of mathematics and physics that arises in definite integration and is intimately related with very deep results surrounding the prime number theorem. While many of the properties of this function have been investigated, there remain important fundamental conjectures (most notably the Riemann hypothesis) that remain unproved to this day. The Riemann zeta function is denoted zeta(s) and is plotted above (using two different scales) along the real axis.
+
+RiemannZetaReImAbs
+
+        Min        Max
+Re    -15           15
+Im    -15           15
+
+In general, zeta(s) is defined over the complex plane for one complex variable, which is conventionally denoted s (instead of the usual z) in deference to the notation used by Riemann in his 1859 paper that founded the study of this function (Riemann 1859).
+
+zeta(s) is implemented in the Wolfram Language as Zeta[s].
+
+RiemannZetaRidges
+The plot above shows the "ridges" of |zeta(x+iy)| for 0<x<1 and 1<y<100. The fact that the ridges appear to decrease monotonically for 0<=x<=1/2 is not a coincidence since it turns out that monotonic decrease implies the Riemann hypothesis (Zvengrowski and Saidak 2003; Borwein and Bailey 2003, pp. 95-96).
+
+On the real line with x>1, the Riemann zeta function can be defined by the integral
+
+ zeta(x)=1/(Gamma(x))int_0^infty(u^(x-1))/(e^u-1)du,
+(1)
+where Gamma(x) is the gamma function. 
+Image
+Image
+Image
+PeterKrut krutpeter — 10/29/2023 6:01 AM
+Tip 1057: To understand any function better, for example Riemann zeta function just input 0,1,-1 or some trascendental numbers until it breaks :trolley:
+I may be stupid incognito9459 — 10/29/2023 6:22 AM
+Tip 1058: In topology, knot theory is the study of mathematical knots. While inspired by knots which appear in daily life, such as those in shoelaces and rope, a mathematical knot differs in that the ends are joined so it cannot be undone, the simplest knot being a ring (or "unknot"). In mathematical language, a knot is an embedding of a circle in 3-dimensional Euclidean space, ℝ³. Two mathematical knots are equivalent if one can be transformed into the other via a deformation of ℝ³ upon itself (known as an ambient isotopy); these transformations correspond to manipulations of a knotted string that do not involve cutting it or passing it through itself.
+
+Knots can be described in various ways. Using different description methods, there may be more than one description of the same knot. For example, a common method of describing a knot is a planar diagram called a knot diagram, in which any knot can be drawn in many different ways. Therefore, a fundamental problem in knot theory is determining when two descriptions represent the same knot.
+
+A complete algorithmic solution to this problem exists, which has unknown complexity. In practice, knots are often distinguished using a knot invariant, a "quantity" which is the same when computed from different descriptions of a knot. Important invariants include knot polynomials, knot groups, and hyperbolic invariants.
+
+The original motivation for the founders of knot theory was to create a table of knots and links, which are knots of several components entangled with each other. More than six billion knots and links have been tabulated since the beginnings of knot theory in the 19th century.
+
+To gain further insight, mathematicians have generalized the knot concept in several ways. Knots can be considered in other three-dimensional spaces and objects other than circles can be used; see knot (mathematics). For example, a higher-dimensional knot is an n-dimensional sphere embedded in (n+2)-dimensional Euclidean space.
+Image
+Image
+Scarlet_ ._.scarlet — 10/29/2023 7:49 AM
+Tip 1059: Now I personally believe that the Riemann series theorem is very easy and quickly solvable, people who are unable to solve it with 9% of their power simply have a skill issue
+Lilirine lilirine — 10/29/2023 12:23 PM
+Tip 1060: New Nvidia card just dropped
+᲼᲼ 8bitkyanii — 10/30/2023 2:57 AM
+1061: Intel Arc is better
+zxc ghoul 1337 mamku_ebal — 10/30/2023 11:12 AM
+Tip 1062: i literally just stole all of these tips and tricks and put them into my modpack
+Judith the Steampunker judiththesteampunker — 10/31/2023 11:36 PM
+Tip 1063: @🌸Nrmot (✨Shadow Government✨)🌸 can you center the project cbt logo
+hh-h-h hh_h_h — 10/31/2023 11:44 PM
+tip: 1064 it is centered your delusional
+tip: 1065 i mean you're
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 10/31/2023 11:48 PM• @Ministry of CBT
+Tip 1066: ask @Wasd YT
+Judith the Steampunker judiththesteampunker — 10/31/2023 11:53 PM
+Tip 1067: @Wasd YT center the project cbt logo
+Tip 1068: infinite mokou reaction memes pt. 15
+Tip 1069: nothing
+Wasd YT wasd.yt — 11/01/2023 8:36 AM
+Tip 1070: you want me to do the logo in pixel art
+Tip 1071: send me the CBT logo and specify Instructions
+diego26007 — 11/02/2023 11:35 PM
+Tip 1072: lim x→∞ 10^-x. Prove that x approaches to zero.
+Tip 1073: Fuck Sin, Cos, Tan and Sec. Arcsin, Arccos, Arctan and Arcsec are way cooler 
+I may be stupid incognito9459 — 11/03/2023 12:30 AM
+Tip 1074: proof by desmos
+Image
+Judith the Steampunker judiththesteampunker — 11/03/2023 3:46 AM
+Tip 1075: there is probably an infinite amount of decimals between 0 and 1, people are just too lazy to find out
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 11/03/2023 4:01 AM• @Ministry of CBT
+Tip 1076: Made in Python Material Registry System :trolling:
+oliwier509 — 11/05/2023 1:06 AM
+Tip 1077: Doki Doki Waku Waku
+I may be stupid incognito9459 — 11/10/2023 4:46 PM
+Tip 1078: I really really want to squeeze Koishi's eyeball.
+
+Let me preface this with the fact that I have had many tests done and I have no personality disorders.
+
+I really really want to squeeze Koishi's third eye. I look at it and I think "that looks freaking squeezable dude" and I want to reach into my screen and grip it with my hands and squeeze it as hard as I can but I just can't do it. Koishi isn't real so I can't squeeze her eyeball. It makes me sad to think about that actually. When I tell my friends and family and coworkers about my dream of squeezing Koishi's eyeball they spit at me and call me names and punch and kick me.
+
+They can pull my hair and throw doodoo feces at me all they want but I will never quit what I love and what I love is fantasizing my hands gripping at Koishi's squishy eyeball. Does anyone else feel similarly? I don't feel the same way about Satori's eyeball. It's specifically Koishi's. I want to know if it makes a squeaky noise, you know? I wanna see how she freaking reacts when I grab at her big eyeball.
+
+Do you think she would like, knock my block off or something? Would she scream and cry if I squeezed her big old eyeball? I would laugh actually. I would do a big "oh ho ho" belly laugh. I would hold my belly and laugh after squeezing her big eyeball. it would feel so good to squeeze it in my hands. Just a little honk honk like a frickin' clown nose.
+hh-h-h hh_h_h — 11/10/2023 4:54 PM
+Tip 1079: Great. You just made me cum. My pipi obliterated after reading what you posted.
+I may be stupid incognito9459 — 11/11/2023 8:05 PM
+Tip 1080: Am I the Asshole for beating up my 14-year-old cousin for calling Touhou an anime?
+
+
+Am I the Asshole for beating up my 14-year-old cousin for calling Touhou an anime?
+
+Recently It was my sisters birthday and among the guests was my little cousin……
+So, I was minding my own business, reveling in the majesty of Gensokyo(playing Touhou 10, the objectively best game in the series!)when my 14-year-old cousin casually strolled into my room and had the audacity to refer to Touhou as an anime! The nerve! I asked him what could possibly have given him such a obviously incorrectly false opinion, he showed me a clip from memories of Phantasm, and worse of all it was the episode 18 hot spring scene! Such lewd obscenity fit only for degenerates who would dare harbor impure thoughts about the innocent Touhous!
+
+Even worse when I tried to correct him and told him it was made by fans, he denied it! And claimed the Touhou games where made by fans, and then he said this! 
+
+“Look man those sprites look ugly as fuck! They look like they where drawn by a toddler with drown syndrome! No way that’s from an official game!”
+
+
+It was that, that sentence, that he dared utter from this impure lips is what
+broke the camels back….what made my blood my blood boil! He dared insult the Glorious sprites drawn by the hand of Zun-Sama!
+
+Naturally, I couldn't let such sacrilege stand, and I may have...introduced him to the power of my Danmaku spell cards(I shot his left eye out with a BB gun). And when he was down on the floor screaming in pain I used my special spell card (Kick to the skull) repeatedly till he lost consciousness, now, my family is upset with me, and I'm wondering if I might have overreacted. So, AITA?
+Wasd YT wasd.yt — 11/11/2023 8:08 PM
+Tip 1081: yes you are the asshole kys 
+iamyayazz — 11/11/2023 8:12 PM
+Tip 1082: the person above me is italian please disregard his opinions
+I may be stupid incognito9459 — 11/11/2023 8:16 PM
+Tip 1083: mama mia i break-a the pasta *tarantella napoletana plays 
+Wasd YT wasd.yt — 11/11/2023 8:22 PM
+Tip 1084: the person stating tip 1082 is British disregard his opinion
+iamyayazz — 11/11/2023 8:36 PM
+Tip 1085: Tip number 1084 and 1085 are false :trolley:
+Judith the Steampunker judiththesteampunker — 11/12/2023 12:59 PM
+Tip 1086: i HATE the fr*nch and bri#ish
+Wasd YT wasd.yt — 11/12/2023 1:02 PM
+Tip 1087: tip 1085 is false and this statement is false
+zxc ghoul 1337 mamku_ebal — 11/12/2023 1:06 PM
+Tip 1088: Bri'ish chap, oi bruv, glad to make your acquaintance today mate, i propose to you, exchange 1 pound for a bo'ol o' wa'er
+zxc ghoul 1337 mamku_ebal — 11/12/2023 5:14 PM
+Tip 1089: art is a quantum superposition of "we are so back" and "it's so over", forever
+Scarlet_ ._.scarlet — 11/14/2023 7:28 PM
+Tip 1090: No you don't, that is literally my wife :yuukainsanae:
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 11/14/2023 7:29 PM• @Ministry of CBT
+Tip 1091: 1984
+Tip 1092: :trolley:
+oliwier509 — 11/14/2023 8:34 PM
+Tip: 1093: tips? What tips? Do you see any tips?
+Image
+Scarlet_ ._.scarlet — 11/14/2023 10:12 PM
+Tip 1094: Aluminium is objectively superior towards Aluminum
+Judith the Steampunker judiththesteampunker — 11/14/2023 11:57 PM
+Tip 1095: Tip 1094 is FAKE
+oliwier509 — 12/11/2023 6:29 AM
+Tip 1096: The tip channel is dead, this is so sad
+᲼᲼ 8bitkyanii — 01/21/2024 2:05 PM
+Tip 1097: unpopular opinion, wasd was a vital member of this server's survival 
+Judith the Steampunker judiththesteampunker — 01/21/2024 4:03 PM
+Tip 1098: wasd is NOT a vital member of this server and provides absolutely ZERO benefits
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 01/25/2024 8:22 PM• @Ministry of CBT
+Tip 1099: Someone said "I agree" however the tips chain rule was broken. Sorry for the inconvenience. This errorhas been corrected
+Judith the Steampunker judiththesteampunker — 01/26/2024 5:24 PM
+Tip 1100: infinite mokou reaction memes pt. 16
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 01/26/2024 5:26 PM• @Ministry of CBT
+Tip 1101: thank you @᲼᲼ and @Judith the Steampunker for reviving the tips channel. This message is sponsored by the shadow government.
+᲼᲼ 8bitkyanii — 01/26/2024 6:39 PM
+Tip 1102: hahoohafafagaga
+diego26007 — 02/04/2024 11:18 AM
+Tip 1103: Fire in the greg!
+᲼᲼ 8bitkyanii — 02/04/2024 12:20 PM
+Tip 1104: Join the CBT Discord Server for Extra CBT!
+oliwier509 — 02/04/2024 5:04 PM
+Tip 1105: you will be gregregated based on the amount of star particles in the atmosphere
+diego26007 — 02/04/2024 8:05 PM
+Tip 1106: Hello fellow greggers. It has been communicated to me that some people in this community possess the disease known as Ligma. After a lot of research, we have come to the conclusion that the comrades affected by this sickness must recieve overwhelming doses of Marisex 420mg and Gregging 69mg. Thanks for your attention, and keep safe, fellow greggers.
+Judith the Steampunker judiththesteampunker — 02/25/2024 8:21 PM
+Tip 1107: create and its addons are the worst mods ever
+zxc ghoul 1337 mamku_ebal — 02/26/2024 3:35 PM
+Tip 1108: Sexual orientation is a complex and multifaceted aspect of identity, and it is not determined by a person's sexual behavior or interests. It is possible for a guy to enjoy sucking dick without being attracted to guys as a whole or identifying as gay. Sexual behavior and sexual orientation are two separate aspects of a person's identity, and it is important to recognize that they do not always align. It is important to respect people's self-identification and to recognize that there is a wide range of diversity when it comes to human sexuality.
+oliwier509 — 02/26/2024 11:05 PM
+Tip 1109: if your sexuality doesn't attract you to Marisa Kirisame, then your sexuality is wrong :trolling:
+Judith the Steampunker judiththesteampunker — 03/01/2024 2:17 AM
+Tip 1110: reminder that @🌸Nrmot (✨Shadow Government✨)🌸 needs to update the tips doc
+Tip 1111: infinite mokou reaction memes pt. 17
+᲼᲼ 8bitkyanii — 03/01/2024 4:38 AM
+Tip 1112: I can't wait to see this tip in-game
+Judith the Steampunker judiththesteampunker — 03/01/2024 10:01 PM
+Tip 1113: update the tips doc @🌸Nrmot (✨Shadow Government✨)🌸
+trulyyes trulyno — 03/02/2024 12:15 AM
+Tip 1114: Don't trust any tip except tip #69 and #420
+Judith the Steampunker judiththesteampunker — 03/02/2024 2:11 AM
+Tip 1115: Tip 1114 is FAKE
+oliwier509 — 03/02/2024 5:01 AM
+Tip 1116: Don't trust any of the tips :trolling:
+᲼᲼ 8bitkyanii — 03/02/2024 6:24 AM
+Tip 1117: Treat all tips as gospel
+Judith the Steampunker judiththesteampunker — 03/05/2024 3:46 PM
+Tip 1118: @🌸Nrmot (✨Shadow Government✨)🌸 update the tips doc
+🌸Nrmot (✨Shadow Government✨)🌸 nrmot — 03/05/2024 8:41 PM• @Ministry of CBT
+Tip 1119: the tips doc will be updated today. Next update interval will now be every 500-600 tips
+Judith the Steampunker judiththesteampunker — Yesterday at 8:09 PM
+Tip 1120: @🌸Nrmot (✨Shadow Government✨)🌸 has the tips doc been updated
+trulyyes trulyno — Yesterday at 8:16 PM
+Tip 1121: working at McDonald's will increase your odds of surviving in CBT
+Judith the Steampunker judiththesteampunker — Yesterday at 8:21 PM
+Tip 1122: can confirm
+trulyyes trulyno — Yesterday at 8:22 PM
+Tip 1123: Drop philosophy. There is no philosophy when CBT
